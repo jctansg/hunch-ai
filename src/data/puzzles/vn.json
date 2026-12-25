@@ -1,0 +1,518 @@
+{
+  "umbrella": {
+    "name": "ô",
+    "article": "chiếc",
+    "aliases": ["umbrella", "umbrellas", "dù", "cây dù", "cái ô", "dù che mưa", "brolly", "parasol"],
+    "category": "Đồ vật bạn mang theo",
+    "facts": [
+      "Một tán vải không thấm nước căng trên các nan kim loại gấp được ở quanh một trục giữa, được che trên đầu.",
+      "Nó giúp bạn tránh mưa; phiên bản che nắng (dù che nắng) tạo bóng râm.",
+      "Khi mở ra, nó là một mái vòm tròn; khi gấp lại, nó là một thanh dài và mảnh, còn loại gấp gọn thu nhỏ đủ để bỏ vào túi.",
+      "Người Ai Cập cổ đại, Assyria và Trung Quốc đã dùng những chiếc dù che nắng như thế từ hàng nghìn năm trước.",
+      "Nó có đủ mọi màu sắc; màu đen trơn là kiểu cổ điển.",
+      "Đây là một trong những món đồ hay bị bỏ quên nhất trên xe buýt và tàu hỏa.",
+      "Người ta nói mở dù trong nhà sẽ mang lại điều xui xẻo."
+    ]
+  },
+  "penguin": {
+    "name": "chim cánh cụt",
+    "article": "con",
+    "aliases": ["penguin", "penguins", "cánh cụt", "chim cánh cụt hoàng đế", "emperor penguin", "king penguin"],
+    "category": "Một loài động vật",
+    "facts": [
+      "Một loài chim biển không biết bay: đôi cánh của nó là những vây cứng giúp nó bơi.",
+      "Nó sống ở nửa nam của thế giới, từ Nam Cực đến Nam Phi, Nam Mỹ, Úc và quần đảo Galápagos.",
+      "Lưng đen, bụng trắng; có khoảng 18 loài, từ cao 30 cm đến hơn một mét (loài hoàng đế).",
+      "Nó ăn cá, nhuyễn thể krill và mực, và một số loài lặn sâu hàng trăm mét.",
+      "Trên cạn, nó đi thẳng đứng với dáng lắc lư, và trượt trên bụng trên băng.",
+      "Nó sinh sản thành những quần thể khổng lồ, ồn ào và nồng mùi phân.",
+      "Bộ lông của nó ngắn, dày và không thấm nước, chứ không xù phồng."
+    ]
+  },
+  "pineapple": {
+    "name": "dứa",
+    "article": "quả",
+    "aliases": ["pineapple", "pineapples", "quả dứa", "trái dứa", "thơm", "khóm", "ananas"],
+    "category": "Thứ bạn ăn được",
+    "facts": [
+      "Một loại quả nhiệt đới có lớp vỏ cứng, gai nhọn, họa tiết hình thoi và một chỏm lá cứng, sắc nhọn.",
+      "Bên trong là phần thịt vàng óng, ngọt và mọng nước bao quanh một lõi cứng.",
+      "Nó mọc từ giữa một cây thấp nhiều gai, mỗi lúc một quả, và mất hơn một năm mới chín.",
+      "Nó bắt nguồn từ Nam Mỹ; Costa Rica và Philippines là những nơi trồng nhiều ngày nay.",
+      "Nó chứa một loại enzyme là bromelain, giúp phân giải protein và làm lưỡi bạn tê rần.",
+      "Quả chín có mùi thơm ngọt ở phần gốc.",
+      "Nó được ăn tươi, ép nước, nướng vào bánh và (trước sự kinh hoàng của một số người) đặt lên pizza."
+    ]
+  },
+  "lighthouse": {
+    "name": "hải đăng",
+    "article": "ngọn",
+    "aliases": ["lighthouse", "lighthouses", "ngọn hải đăng", "đèn biển", "beacon tower"],
+    "category": "Một địa điểm",
+    "facts": [
+      "Một tòa tháp cao trên bờ biển hoặc hòn đảo với ngọn đèn mạnh trên đỉnh để dẫn đường cho tàu thuyền vào ban đêm.",
+      "Mỗi ngọn hải đăng nháy theo kiểu riêng để thủy thủ biết mình đang nhìn thấy ngọn nào.",
+      "Một thấu kính thủy tinh lớn trong phòng đèn ở trên đỉnh hội tụ chùm sáng để có thể nhìn thấy từ nhiều kilômét ngoài biển.",
+      "Hầu hết được sơn màu trắng, thường có sọc đỏ hoặc đen để nổi bật vào ban ngày; nhiều nơi còn có còi sương mù.",
+      "Một ngọn hải đăng cổ là Pharos ở Alexandria, từng là một trong bảy kỳ quan thế giới.",
+      "Ngày xưa những người canh giữ sống trong đó; ngày nay gần như tất cả đều tự vận hành bằng điện.",
+      "Nhiều ngọn là tháp tròn bằng đá, gạch hoặc gang, và một số ngọn có thể tham quan."
+    ]
+  },
+  "bicycle": {
+    "name": "xe đạp",
+    "article": "chiếc",
+    "aliases": ["bicycle", "bicycles", "bike", "bikes", "xe đạp thường", "cycle", "push bike", "pushbike"],
+    "category": "Một phát minh",
+    "facts": [
+      "Một cỗ máy hai bánh mà bạn đi bằng cách đạp bàn đạp; một dây xích truyền chuyển động ra bánh sau.",
+      "Chiếc đầu tiên, được chế tạo ở Đức năm 1817, không có bàn đạp: người đi đẩy xe bằng chân.",
+      "Nó có ghi đông để lái, phanh và một chỗ ngồi gọi là yên xe.",
+      "Khung xe thường bằng kim loại (thép hoặc nhôm), đôi khi bằng sợi carbon, và có đủ mọi màu sắc.",
+      "Người ta đi xe để di chuyển, giải trí, tập thể dục và trong các cuộc đua; một số xe có chuông và đèn.",
+      "Mỗi năm lượng xe đạp được sản xuất nhiều hơn ô tô; một số xe nay có động cơ điện."
+    ]
+  },
+  "octopus": {
+    "name": "bạch tuộc",
+    "article": "con",
+    "aliases": ["octopus", "octopuses", "octopi", "con bạch tuộc", "octopodes"],
+    "category": "Một loài động vật",
+    "facts": [
+      "Một loài động vật biển thân mềm với tám cánh tay xếp đầy giác hút và hoàn toàn không có xương.",
+      "Nó có ba trái tim và máu màu xanh.",
+      "Nó có thể thay đổi màu sắc và kết cấu da trong chớp mắt để ẩn mình, và phun mực đen để tẩu thoát.",
+      "Nó rất thông minh: nó mở được lọ, giải câu đố và mang vỏ sò để trốn vào đó.",
+      "Nó có mỏ cứng, sắc nhọn và ăn cua, động vật có vỏ và cá.",
+      "Nó có thể chui qua bất kỳ khe hở nào lớn hơn mỏ của mình; loài lớn nhất có sải tay hơn bốn mét.",
+      "Nó được dùng làm thức ăn ở nhiều nơi, từ Địa Trung Hải đến Nhật Bản và Hàn Quốc."
+    ]
+  },
+  "candle": {
+    "name": "nến",
+    "article": "cây",
+    "aliases": ["candle", "candles", "cây nến", "đèn cầy", "tealight", "tea light"],
+    "category": "Đồ vật trong nhà",
+    "facts": [
+      "Một thanh hoặc khối sáp có sợi bấc chạy qua giữa; khi đốt, ngọn lửa làm chảy và đốt cháy sáp.",
+      "Nó tỏa ánh sáng và một chút hơi ấm, và đã thắp sáng các ngôi nhà suốt hàng nghìn năm trước khi có đèn điện.",
+      "Nó được làm từ sáp paraffin, sáp ong, sáp đậu nành hoặc các loại sáp khác, có đủ mọi màu, và nhiều loại có hương thơm.",
+      "Nó có dạng nến thon dài, nến cột dày, nến trà nhỏ và nến trong lọ thủy tinh.",
+      "Người ta thổi tắt nến trên bánh sinh nhật và thắp chúng trong ngày lễ, bữa tối và những lúc mất điện.",
+      "Ngọn lửa có thể làm bạn bị bỏng, vì vậy không bao giờ nên để nến một mình."
+    ]
+  },
+  "volcano": {
+    "name": "núi lửa",
+    "article": "ngọn",
+    "aliases": ["volcano", "volcanoes", "volcanos", "ngọn núi lửa", "núi phun lửa"],
+    "category": "Một địa điểm",
+    "facts": [
+      "Một lỗ hổng trong vỏ Trái Đất nơi đá nóng chảy (magma), tro và khí phun trào hoặc rỉ ra.",
+      "Thường là một ngọn núi hình nón được tạo nên từ các lớp dung nham nguội và tro.",
+      "Nó có thể đang hoạt động, đang ngủ (tạm ngừng) hoặc đã tắt hẳn.",
+      "Dung nham có thể nóng hơn 1.000°C và phát sáng màu cam, đỏ; khí của nó có mùi trứng thối.",
+      "Nhiều ngọn nằm quanh \"Vành đai lửa\" Thái Bình Dương; một số nằm dưới biển, và những hòn đảo như Hawaii, Iceland được hình thành từ chúng.",
+      "Một vụ phun trào có thể gây chết người, nhưng đất núi lửa rất màu mỡ.",
+      "Obsidian, một loại thủy tinh tự nhiên màu đen bóng, hình thành khi dung nham nguội đi rất nhanh."
+    ]
+  },
+  "popcorn": {
+    "name": "bắp rang",
+    "article": "",
+    "aliases": ["popcorn", "popcorns", "pop corn", "popped corn", "bắp rang bơ", "bỏng ngô", "bỏng"],
+    "category": "Thứ bạn ăn được",
+    "facts": [
+      "Một món ăn vặt làm từ hạt của một loại ngô đặc biệt, nở phồng và bung ra khi được làm nóng.",
+      "Mỗi hạt chứa một giọt nước; nhiệt biến nó thành hơi nước cho đến khi lớp vỏ cứng bung ra với tiếng \"bốp\".",
+      "Hạt ngô lộn ngược từ trong ra ngoài thành một khối xốp nhẹ, trắng, giòn.",
+      "Nó được ăn với muối, bơ, hoặc ngọt với caramel hay đường, và tỏa mùi rất thơm trong lúc nổ.",
+      "Đây là món ăn vặt kinh điển ở rạp chiếu phim.",
+      "Người dân châu Mỹ đã rang ngô từ hàng nghìn năm trước.",
+      "Những hạt không bao giờ nổ đôi khi được gọi là \"bà già ế\" (old maids)."
+    ]
+  },
+  "telescope": {
+    "name": "kính viễn vọng",
+    "article": "chiếc",
+    "aliases": ["telescope", "telescopes", "kính thiên văn", "ống ngắm", "spyglass", "spy glass"],
+    "category": "Một phát minh",
+    "facts": [
+      "Một dụng cụ giúp những vật ở xa trông to và gần hơn, sử dụng thấu kính hoặc gương cong.",
+      "Những chiếc đầu tiên được chế tạo ở Hà Lan năm 1608; Galileo hướng một chiếc lên bầu trời năm 1609 và nhìn thấy các vệ tinh quanh Sao Mộc.",
+      "Nó thường là một ống dài đặt trên giá đỡ hoặc chân ba chân, và bạn nhìn qua thị kính ở một đầu.",
+      "Những chiếc khổng lồ nằm trong các đài thiên văn có mái vòm trên đỉnh núi, và một số được phóng lên vũ trụ.",
+      "Người ta dùng chúng để ngắm sao ban đêm, nghiên cứu thiên văn, và quan sát chim hoặc tàu thuyền; loại cầm tay nhỏ gọi là ống ngắm.",
+      "Nhìn Mặt Trời qua kính này có thể làm bạn bị mù."
+    ]
+  },
+  "cactus": {
+    "name": "xương rồng",
+    "article": "cây",
+    "aliases": ["cactus", "cacti", "cactuses", "cây xương rồng", "saguaro", "prickly pear"],
+    "category": "Một sinh vật sống",
+    "facts": [
+      "Một loài thực vật nhiều gai từ nơi khô hạn, chủ yếu ở châu Mỹ, dự trữ nước trong thân xanh, dày và có lớp sáp.",
+      "Gai của nó là những chiếc lá biến đổi qua quá trình tiến hóa: chúng bảo vệ cây khỏi động vật và che nắng cho cây.",
+      "Một số loài nhỏ và tròn như quả bóng; xương rồng saguaro mọc thành cột cao có nhánh, cao hơn 12 mét.",
+      "Nhiều loài có hoa rực rỡ, và một số cho quả ngọt.",
+      "Một số loài được dùng làm thức ăn, như quả xương rồng lê gai và lá nopal.",
+      "Đây là cây cảnh trong nhà được ưa chuộng vì cần rất ít nước, và các cửa hàng cây cảnh đều bán.",
+      "Gai của nó có thể đâm vào và làm bạn đau."
+    ]
+  },
+  "piano": {
+    "name": "đàn piano",
+    "article": "",
+    "aliases": ["piano", "pianos", "dương cầm", "pianoforte", "grand piano", "upright piano"],
+    "category": "Thứ bạn chơi được",
+    "facts": [
+      "Một loại nhạc cụ lớn với bàn phím gồm 88 phím đen và trắng.",
+      "Nhấn một phím làm một chiếc búa bọc nỉ gõ vào những dây thép căng bên trong.",
+      "Nó được phát minh ở Ý vào khoảng năm 1700; tên đầy đủ của nó, pianoforte, có nghĩa là \"nhỏ–to\".",
+      "Nó có dạng đàn đứng cao dựa vào tường hoặc đàn grand dài đặt trên ba chân với nắp đậy có thể mở lên.",
+      "Thùng đàn bằng gỗ, thường màu đen bóng, bao quanh một khung gang nặng, nên đàn rất nặng; nhiều chiếc đặt trên bánh xe nhỏ.",
+      "Bàn đạp ở dưới điều chỉnh âm thanh của các nốt; cũng có các phiên bản điện tử kỹ thuật số."
+    ]
+  },
+  "honeybee": {
+    "name": "ong mật",
+    "article": "con",
+    "aliases": ["honeybee", "honeybees", "honey bee", "honey bees", "con ong", "ong", "bee"],
+    "category": "Một loài động vật",
+    "facts": [
+      "Một loài côn trùng nhỏ biết bay, sống trong một đàn lớn gồm một ong chúa, hàng nghìn ong thợ và một vài ong đực.",
+      "Nó thu mật hoa và phấn hoa từ các bông hoa, đồng thời thụ phấn cho cây trồng.",
+      "Nó tạo ra mật ong và sáp ong, và xây một tổ gồm các ô sáp hình sáu cạnh.",
+      "Nó có các sọc vàng kim và đen, thân phủ đầy lông tơ nhỏ.",
+      "Ong thợ có thể đốt một lần rồi chết; nó nhảy \"điệu lắc lư\" để chỉ cho những con khác biết hoa ở đâu.",
+      "Nó vo ve vì đôi cánh đập khoảng 200 lần mỗi giây; những người nuôi ong giữ các đàn ong trong tổ bằng gỗ."
+    ]
+  },
+  "snowman": {
+    "name": "người tuyết",
+    "article": "",
+    "aliases": ["snowman", "snowmen", "snow man", "con người tuyết", "snowwoman", "snow person"],
+    "category": "Thứ do con người tạo ra",
+    "facts": [
+      "Một hình nhân được dựng từ hai hoặc ba quả cầu tuyết lớn nén chặt, chồng lên nhau.",
+      "Nó thường được gắn một củ cà rốt làm mũi, than hoặc sỏi làm mắt và cúc áo, cành cây làm tay, và thường có mũ cùng khăn quàng.",
+      "Người ta dựng nó để giải trí vào những ngày có tuyết, và nó sẽ tan khi thời tiết ấm lên.",
+      "Tuyết nén lại tốt nhất khi hơi ướt, gần nhiệt độ đóng băng.",
+      "Người ta đã tạo ra chúng ít nhất từ thời Trung Cổ.",
+      "Nó có màu trắng, tròn và thường cao bằng một đứa trẻ hoặc một người lớn nhỏ con."
+    ]
+  },
+  "toothbrush": {
+    "name": "bàn chải đánh răng",
+    "article": "cái",
+    "aliases": ["toothbrush", "toothbrushes", "bàn chải răng", "cái bàn chải đánh răng", "bàn chải", "tooth brush"],
+    "category": "Đồ vật trong nhà",
+    "facts": [
+      "Một chiếc bàn chải nhỏ trên cán dài để làm sạch răng, dùng cùng kem đánh răng, thường hai lần mỗi ngày.",
+      "Cán thường bằng nhựa, đôi khi bằng tre, và có đủ mọi màu sắc; lông bàn chải thường bằng nylon.",
+      "Bàn chải lông đã được làm ở Trung Quốc vào cuối thế kỷ 15; trước đó người ta nhai cành cây.",
+      "Loại chạy điện kêu vo vo và làm lông bàn chải xoay hoặc rung.",
+      "Các nha sĩ khuyên thay bàn chải khoảng mỗi ba tháng.",
+      "Nó được để trong phòng tắm, thường dựng đứng trong cốc cạnh bồn rửa."
+    ]
+  },
+  "library": {
+    "name": "thư viện",
+    "article": "",
+    "aliases": ["library", "libraries", "thư viện sách", "phòng đọc sách", "public library"],
+    "category": "Một địa điểm",
+    "facts": [
+      "Một tòa nhà hoặc căn phòng đầy sách và các phương tiện truyền thông khác, nơi mọi người có thể đọc tại chỗ hoặc mượn miễn phí.",
+      "Sách được xếp trên kệ theo chủ đề hoặc tác giả, và thủ thư giúp bạn tìm tài liệu.",
+      "Bạn thường cần thẻ thư viện để mượn, và phải trả lại đồ đúng hạn.",
+      "Nơi này nổi tiếng yên tĩnh, và những cuốn sách cũ tạo cho nó một mùi đặc trưng.",
+      "Thư viện cổ Alexandria từng là một trong những thư viện nổi tiếng nhất.",
+      "Nhiều thư viện còn cho mượn phim và trò chơi, có máy tính, và tổ chức các câu lạc bộ đọc sách cùng nhiều sự kiện."
+    ]
+  },
+  "mushroom": {
+    "name": "nấm",
+    "article": "cây",
+    "aliases": ["mushroom", "mushrooms", "cây nấm", "nấm ăn", "toadstool", "toadstools"],
+    "category": "Một thứ trong tự nhiên",
+    "facts": [
+      "Phần quả thể của một loài nấm. Nấm không phải thực vật cũng không phải động vật mà thuộc một giới riêng.",
+      "Nó thường có một cái chân và mũ hình dù, bên dưới có mang hoặc lỗ giải phóng bào tử.",
+      "Nó mọc ở những nơi ẩm ướt, râm mát: thảm rừng, gỗ mục và bãi cỏ sau mưa.",
+      "Nhiều loại được ăn, như nấm mỡ, nấm hương và nấm portobello, và được nấu như rau; một số loài hoang dã cực độc.",
+      "Phần lớn thân nấm là một mạng sợi ẩn dưới lòng đất; cây nấm chỉ là phần nhô lên.",
+      "Hầu hết có màu trắng, nâu hoặc nâu nhạt; một vài loài màu đỏ tươi có đốm trắng.",
+      "Nó mềm và có mùi đất đặc trưng."
+    ]
+  },
+  "hot-air-balloon": {
+    "name": "khinh khí cầu",
+    "article": "chiếc",
+    "aliases": ["hot air balloon", "hot air balloons", "hot-air balloon", "chiếc khinh khí cầu", "khí cầu", "air balloon", "balloon"],
+    "category": "Một phát minh",
+    "facts": [
+      "Một túi vải khổng lồ gọi là vỏ khí cầu, bên dưới treo một giỏ, bay lên nhờ đốt nóng không khí bên trong bằng đầu đốt ga.",
+      "Không khí nóng nhẹ hơn không khí mát xung quanh nên khinh khí cầu bay lên.",
+      "Phi công chỉ có thể điều khiển cho nó lên hoặc xuống; còn gió quyết định nó trôi về đâu.",
+      "Chuyến bay chở người đầu tiên diễn ra ở Paris năm 1783.",
+      "Giỏ thường được đan bằng mây; vỏ khí cầu bằng nylon sáng màu, thường có nhiều màu, và cao hơn một ngôi nhà.",
+      "Đầu đốt gầm lên và phát sáng; người ta đi khinh khí cầu lúc bình minh để ngắm cảnh và trong các lễ hội."
+    ]
+  },
+  "giraffe": {
+    "name": "hươu cao cổ",
+    "article": "con",
+    "aliases": ["giraffe", "giraffes", "con hươu cao cổ", "hươu", "girafe"],
+    "category": "Một loài động vật",
+    "facts": [
+      "Loài động vật cao nhất còn sống, cao tới khoảng 5,5 mét, với chiếc cổ rất dài và đôi chân dài.",
+      "Nó sống trên các đồng cỏ xavan ở châu Phi.",
+      "Bộ lông của nó có những mảng màu cam nâu ngăn cách bởi các đường nhạt, và mỗi cá thể có họa tiết khác nhau.",
+      "Nó ăn lá từ các cây cao, đặc biệt là cây keo, bằng chiếc lưỡi dài màu sẫm.",
+      "Chiếc cổ của nó có bảy đốt xương, bằng đúng số đốt cổ của bạn.",
+      "Nó hầu như im lặng nhưng có thể ngân nga và phì mũi; nó chạy nhanh và đá đủ mạnh để chống lại sư tử.",
+      "Trên đầu nó có hai nút sừng nhỏ, phủ lông, gọi là ossicones (sừng da)."
+    ]
+  },
+  "pizza": {
+    "name": "bánh pizza",
+    "article": "chiếc",
+    "aliases": ["pizza", "pizzas", "chiếc bánh pizza", "bánh pizza Ý", "pizza pie"],
+    "category": "Thứ bạn ăn được",
+    "facts": [
+      "Một đế bánh mỏng, tròn phủ sốt cà chua và phô mai, thường là mozzarella, nướng trong lò rất nóng.",
+      "Loại bánh pizza chúng ta biết ngày nay được định hình ở Naples, Ý, vào thế kỷ 18 và 19.",
+      "Lớp phủ đa dạng vô tận: húng quế, xúc xích pepperoni, nấm, ô liu, ớt chuông.",
+      "Nó được cắt thành những miếng hình tam giác và thường được giao nóng trong hộp bìa cứng vuông.",
+      "Một lò nướng bằng củi có thể nướng xong một chiếc trong khoảng 90 giây.",
+      "Nó có mùi thơm tuyệt vời và là một trong những món ăn phổ biến nhất thế giới."
+    ]
+  },
+  "compass": {
+    "name": "la bàn",
+    "article": "chiếc",
+    "aliases": ["compass", "compasses", "chiếc la bàn", "la bàn từ", "magnetic compass"],
+    "category": "Một phát minh",
+    "facts": [
+      "Một dụng cụ nhỏ có kim nam châm tự xoay để chỉ hướng bắc.",
+      "Nó hoạt động được vì chính Trái Đất là một nam châm khổng lồ.",
+      "Nó thường là một hộp tròn có mặt số đánh dấu N, E, S và W (bắc, đông, nam, tây), dưới kính hoặc nhựa trong.",
+      "Nó được phát minh ở Trung Quốc, và thủy thủ đã dùng nó để lái tàu cách đây khoảng 900 năm.",
+      "Người đi bộ đường dài và thủy thủ dùng la bàn cùng bản đồ; điện thoại có sẵn la bàn kỹ thuật số.",
+      "Một thỏi nam châm để gần sẽ làm kim la bàn chỉ sai."
+    ]
+  },
+  "rainbow": {
+    "name": "cầu vồng",
+    "article": "",
+    "aliases": ["rainbow", "rainbows", "chiếc cầu vồng", "dải cầu vồng", "rain bow"],
+    "category": "Một thứ trong tự nhiên",
+    "facts": [
+      "Một dải cung màu sắc trên bầu trời: đỏ, cam, vàng, lục, lam, chàm và tím.",
+      "Nó xuất hiện khi ánh nắng chiếu qua các giọt mưa, những giọt này bẻ cong và tách ánh sáng thành các màu.",
+      "Bạn nhìn thấy nó khi Mặt Trời ở phía sau lưng và mưa ở phía trước, thường ngay sau một trận mưa rào.",
+      "Thực ra nó là một vòng tròn đầy đủ; nhìn từ mặt đất, đường chân trời che khuất phần dưới.",
+      "Đôi khi một cầu vồng thứ hai mờ hơn xuất hiện phía trên nó với màu sắc đảo ngược.",
+      "Nó được tạo nên từ ánh sáng, không phải vật có thể chạm vào, và nó di chuyển khi bạn di chuyển nên bạn không bao giờ đến gần được."
+    ]
+  },
+  "scissors": {
+    "name": "kéo",
+    "article": "cái",
+    "aliases": ["scissors", "scissor", "pair of scissors", "cái kéo", "kéo cắt"],
+    "category": "Một dụng cụ",
+    "facts": [
+      "Một dụng cụ cắt gồm hai lưỡi kim loại nối với nhau bằng một trục xoay; bạn mở và đóng nó bằng các lỗ luồn ngón tay và ngón cái.",
+      "Nó cắt giấy, vải, tóc và dây, phát ra âm thanh \"tách tách\".",
+      "Người Ai Cập cổ đại đã dùng loại có lò xo cách đây hơn 3.000 năm; người La Mã dùng loại có trục giống ngày nay.",
+      "Tay cầm thường bằng nhựa màu; kéo trẻ em có đầu tròn.",
+      "Kéo dành cho người thuận tay trái có hai lưỡi được lắp đổi bên.",
+      "Lưỡi kéo rất sắc nên bạn không bao giờ nên chạy khi cầm kéo."
+    ]
+  },
+  "owl": {
+    "name": "cú",
+    "article": "con",
+    "aliases": ["owl", "owls", "con cú", "chim cú", "barn owl", "snowy owl", "tawny owl"],
+    "category": "Một loài động vật",
+    "facts": [
+      "Một loài chim săn mồi chủ yếu đi săn vào ban đêm.",
+      "Nó có đôi mắt to hướng về phía trước trên khuôn mặt dẹt, tròn, chiếc mỏ khoằm và móng vuốt sắc.",
+      "Nó có thể quay đầu gần ba phần tư vòng.",
+      "Bộ lông mềm, có viền giúp nó bay gần như không tiếng động.",
+      "Nó ăn chuột, chuột đồng, côn trùng và cá, nuốt con mồi nguyên con rồi nôn ra các cục lông và xương.",
+      "Nó kêu \"ú\" hoặc rít lên; có khoảng 250 loài, sống trên mọi lục địa trừ Nam Cực.",
+      "Bộ lông của nó màu nâu, xám hoặc, với cú tuyết ở Bắc Cực, màu trắng."
+    ]
+  },
+  "refrigerator": {
+    "name": "tủ lạnh",
+    "article": "chiếc",
+    "aliases": ["refrigerator", "refrigerators", "fridge", "fridges", "chiếc tủ lạnh", "icebox", "refridgerator"],
+    "category": "Một phát minh",
+    "facts": [
+      "Một thiết bị nhà bếp lớn giữ thức ăn lạnh, khoảng 4°C, để thức ăn tươi lâu hơn.",
+      "Nó bơm một chất làm lạnh hấp thụ nhiệt bên trong và thải nhiệt ra phía sau.",
+      "Nó thường có ngăn đông, dưới -18°C.",
+      "Một ngọn đèn bật lên khi bạn mở cửa, và nó kêu ù ù nhẹ trong lúc chạy.",
+      "Tủ lạnh điện gia đình trở nên phổ biến vào những năm 1920 và 1930; trước đó, người ta dùng tủ ướp bằng những khối đá.",
+      "Nó thường màu trắng hoặc thép không gỉ, cao bằng một người, và người ta dán nam châm cùng giấy ghi chú lên cửa."
+    ]
+  },
+  "carrot": {
+    "name": "cà rốt",
+    "article": "củ",
+    "aliases": ["carrot", "carrots", "củ cà rốt", "carot"],
+    "category": "Thứ bạn ăn được",
+    "facts": [
+      "Một loại rau củ: dài, thuôn nhọn và thường màu cam, với những chiếc lá xanh như lông vũ ở trên đầu.",
+      "Nó mọc dưới lòng đất và được nhổ lên khi thu hoạch.",
+      "Nó giòn khi ăn sống và hơi ngọt, ngọt hơn khi được nấu chín.",
+      "Nó giàu beta-carotene, chất mà cơ thể chuyển hóa thành vitamin A.",
+      "Những củ cà rốt đầu tiên có màu tím hoặc vàng; loại màu cam trở nên phổ biến vào thế kỷ 17.",
+      "Thỏ và ngựa rất thích chúng, và người ta thường dùng một củ làm mũi cho người tuyết."
+    ]
+  },
+  "desert": {
+    "name": "sa mạc",
+    "article": "",
+    "aliases": ["desert", "deserts", "hoang mạc", "sa mạc cát"],
+    "category": "Một địa điểm",
+    "facts": [
+      "Một nơi nhận được rất ít mưa hoặc tuyết: dưới khoảng 250 mm mỗi năm.",
+      "Người ta thường hình dung những đồi cát, nhưng phần lớn sa mạc lại là đá và sỏi.",
+      "Nhiều nơi nóng như thiêu ban ngày và lạnh về đêm, và một số nơi lạnh cả năm: Nam Cực là sa mạc lớn nhất, Sahara là sa mạc nóng lớn nhất.",
+      "Các loài thực vật như xương rồng và động vật như lạc đà sống ở đó với rất ít nước.",
+      "Ốc đảo là một điểm trong sa mạc nơi nước ngầm trào lên mặt đất.",
+      "Cái nóng và tình trạng thiếu nước ở đó có thể gây nguy hiểm cho du khách."
+    ]
+  },
+  "kite": {
+    "name": "diều",
+    "article": "con",
+    "aliases": ["kite", "kites", "con diều", "diều giấy", "cánh diều"],
+    "category": "Thứ bạn chơi",
+    "facts": [
+      "Một khung nhẹ phủ giấy, vải hoặc nhựa, bay theo gió ở đầu một sợi dây dài.",
+      "Nó thường có dạng hình thoi, với chiếc đuôi dài giúp giữ thăng bằng.",
+      "Nó được phát minh ở Trung Quốc cách đây hơn 2.000 năm; khung làm bằng tre hoặc gỗ.",
+      "Người ta thả diều để giải trí vào những ngày nhiều gió ở bãi biển, công viên và đỉnh đồi, và nhiều quốc gia tổ chức lễ hội diều.",
+      "Nó có đủ mọi màu sắc; những chiếc lớn có thể được điều khiển bằng hai dây để biểu diễn, và chúng phần phật, vo ve trong gió.",
+      "Không bao giờ được thả diều gần đường dây điện."
+    ]
+  },
+  "snail": {
+    "name": "ốc sên",
+    "article": "con",
+    "aliases": ["snail", "snails", "con ốc sên", "garden snail", "sea snail", "escargot"],
+    "category": "Một loài động vật",
+    "facts": [
+      "Một loài động vật nhỏ thân mềm, thuộc nhóm thân mềm, với chiếc vỏ xoắn ốc trên lưng.",
+      "Nó trượt chậm chạp bằng một bàn chân cơ, để lại một vệt nhớt.",
+      "Nó có hai cặp xúc tu, với mắt ở đầu cặp dài hơn.",
+      "Ốc sên vườn ăn thực vật và chui ra vào ban đêm và sau mưa; khi trời khô, chúng tự bịt kín bên trong vỏ.",
+      "Chúng sống trên cạn, trong ao hồ và dưới biển; một số loài ốc biển như ốc nón săn cá bằng nọc độc.",
+      "Một số người nuôi chúng làm thú cưng, và ở Pháp chúng được dùng làm món escargot."
+    ]
+  },
+  "cheese": {
+    "name": "phô mai",
+    "article": "",
+    "aliases": ["cheese", "cheeses", "pho mai", "phó mát", "phô-mai"],
+    "category": "Thứ bạn ăn được",
+    "facts": [
+      "Một loại thực phẩm làm từ sữa (bò, dê, cừu hoặc trâu) được để đông đặc, vớt bỏ nước và thường được ủ chín.",
+      "Có hàng nghìn loại: cheddar cứng, brie mềm, phô mai xanh có vân nấm mốc, phô mai Thụy Sĩ có lỗ.",
+      "Nó thường được làm thành những bánh tròn lớn, sau đó cắt thành miếng hình nêm hoặc khối.",
+      "Nó thường có màu vàng nhạt hoặc trắng, và một số loại có mùi rất nồng.",
+      "Người ta đã làm ra nó từ hơn 7.000 năm nay.",
+      "Hầu hết tủ lạnh nhà nào cũng có một ít, và nó được dùng trong bánh mì kẹp, mì Ý và pizza."
+    ]
+  },
+  "mirror": {
+    "name": "gương",
+    "article": "chiếc",
+    "aliases": ["mirror", "mirrors", "chiếc gương", "gương soi", "looking glass"],
+    "category": "Đồ vật trong nhà",
+    "facts": [
+      "Một tấm kính có lớp kim loại sáng bóng ở mặt sau phản chiếu ánh sáng, để bạn có thể nhìn thấy chính mình.",
+      "Nó phản chiếu mọi thứ bị đảo ngược, trái thành phải.",
+      "Nó được treo trong phòng tắm, phòng ngủ và hành lang, và ô tô cũng có gương; kích cỡ từ loại bỏ túi đến loại dài bằng cả người.",
+      "Từ lâu, người ta dùng đá hoặc đồng đánh bóng; gương thủy tinh xuất hiện muộn hơn nhiều.",
+      "Người ta tin rằng làm vỡ gương mang lại bảy năm xui xẻo, và những mảnh vỡ rất sắc.",
+      "Gương cong được dùng bên trong kính viễn vọng, kính tiềm vọng và máy ảnh."
+    ]
+  },
+  "iceberg": {
+    "name": "băng trôi",
+    "article": "tảng",
+    "aliases": ["iceberg", "icebergs", "ice berg", "tảng băng trôi", "núi băng trôi", "núi băng"],
+    "category": "Một thứ trong tự nhiên",
+    "facts": [
+      "Một tảng băng nước ngọt khổng lồ đã tách ra từ sông băng hoặc thềm băng và đang trôi trên biển.",
+      "Khoảng chín phần mười của nó bị chìm dưới nước: \"phần nổi của tảng băng chìm\".",
+      "Nó trôi theo các dòng hải lưu ở vùng biển lạnh quanh Bắc Cực và Nam Cực.",
+      "Nó màu trắng hoặc xanh; lớp băng lâu năm, đặc nhất trông xanh thẳm, và các cạnh của nó có thể lởm chởm.",
+      "Có tảng rộng bằng cả một thành phố; nó nứt, rên rỉ và sủi bọt khi tan, nhả ra những bọt khí cổ đại bị giữ bên trong.",
+      "Nó là mối nguy hiểm cho tàu thuyền: một tảng đã làm tàu Titanic chìm năm 1912."
+    ]
+  },
+  "camera": {
+    "name": "máy ảnh",
+    "article": "chiếc",
+    "aliases": ["camera", "cameras", "chiếc máy ảnh", "máy chụp ảnh", "digital camera", "photo camera"],
+    "category": "Một phát minh",
+    "facts": [
+      "Một thiết bị chụp ảnh bằng cách cho ánh sáng đi qua thấu kính thủy tinh chiếu lên phim hoặc cảm biến kỹ thuật số.",
+      "Bức ảnh lâu đời nhất còn sót lại được chụp ở Pháp vào những năm 1820.",
+      "Màn trập của nó bấm mở trong một phần giây, và nhiều máy có đèn flash.",
+      "Nó thường có màu đen, từ cỡ bỏ túi đến những chiếc chuyên nghiệp lớn có thể thay ống kính.",
+      "Hầu hết điện thoại ngày nay đều có vài máy ảnh tích hợp, và hầu hết máy ảnh chạy bằng pin.",
+      "Người ta dùng nó để ghi lại ngày lễ, tin tức, nghệ thuật và những khoảnh khắc gia đình."
+    ]
+  },
+  "frog": {
+    "name": "ếch",
+    "article": "con",
+    "aliases": ["frog", "frogs", "con ếch", "ếch đồng", "tree frog", "bullfrog"],
+    "category": "Một loài động vật",
+    "facts": [
+      "Một loài lưỡng cư nhỏ với da trơn, ẩm, hai chân sau dài để nhảy và bàn chân có màng để bơi.",
+      "Nó nở từ trứng trong nước thành nòng nọc có đuôi, rồi mọc chân.",
+      "Nó bắt côn trùng và các động vật nhỏ khác bằng chiếc lưỡi dài, dính.",
+      "Nó kêu ộp oạp, đặc biệt vào ban đêm và trong mùa sinh sản.",
+      "Nó thường màu xanh lá hoặc nâu; một số loài ếch nhiệt đới sặc sỡ có độc khi chạm vào.",
+      "Nó thở một phần qua da, sống trên mọi lục địa trừ Nam Cực, và một số người nuôi nó làm thú cưng.",
+      "Thịt đùi ếch được ăn ở một số quốc gia, chẳng hạn như Pháp."
+    ]
+  },
+  "pillow": {
+    "name": "gối",
+    "article": "cái",
+    "aliases": ["pillow", "pillows", "cái gối", "gối đầu", "gối ngủ"],
+    "category": "Đồ vật trong nhà",
+    "facts": [
+      "Một túi vải mềm nhồi lông vũ, lông tơ, bọt biển hoặc sợi tổng hợp, để kê đầu khi ngủ trên giường.",
+      "Nó thường có dạng hình chữ nhật và được lồng vào vỏ gối tháo ra được với đủ mọi màu.",
+      "Bạn thấy chúng trên giường mỗi đêm, và những chiếc gối nhỏ hơn trên ghế sofa.",
+      "Người Ai Cập và người Lưỡng Hà cổ đại dùng những chiếc gối cứng làm từ đá hoặc gỗ.",
+      "Người ta đánh nhau bằng gối để giải trí."
+    ]
+  },
+  "moon": {
+    "name": "mặt trăng",
+    "article": "",
+    "aliases": ["moon", "moons", "trăng", "trăng tròn", "full moon", "luna"],
+    "category": "Một thứ trong tự nhiên",
+    "facts": [
+      "Vệ tinh tự nhiên duy nhất của Trái Đất, cách xa khoảng 384.000 km, quay quanh Trái Đất khoảng mỗi tháng một lần.",
+      "Nó là một khối đá màu xám trắng, phủ đầy hố va chạm và những đồng bằng tối, phủ bụi.",
+      "Nó không tự phát ra ánh sáng: nó chiếu sáng nhờ ánh nắng phản xạ, qua các pha từ không trăng đến trăng tròn.",
+      "Lực hút của nó gây ra thủy triều ở biển.",
+      "Mười hai phi hành gia đã đi bộ trên đó từ năm 1969 đến năm 1972.",
+      "Cùng một mặt luôn hướng về Trái Đất; dưới ánh nắng mặt trời bề mặt nóng như nước sôi, còn trong bóng tối thì lạnh hơn cả điểm đóng băng rất nhiều.",
+      "Bề ngang của nó chỉ bằng khoảng một phần tư Trái Đất."
+    ]
+  }
+}

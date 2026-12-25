@@ -1,0 +1,88 @@
+---
+/*
+ * Shared HTML shell: meta headers, canonical + hreflang alternates, Open
+ * Graph, Twitter cards, JSON-LD and the service-worker registration.
+ */
+import '../styles/global.css';
+import { buildSeo } from '../lib/seo.js';
+
+const { lang = 'en' } = Astro.props;
+const seo = buildSeo(lang);
+const base = import.meta.env.BASE_URL.replace(/\/+$/, '') + '/';
+const dev = import.meta.env.DEV;
+/* Escape "<" so a string inside the JSON-LD can never close the script tag. */
+const jsonLd = JSON.stringify(seo.jsonLd).replace(/</g, '\\u003c');
+const FAVICON_DATA = "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20x='4'%20y='4'%20width='56'%20height='52'%20rx='20'%20fill='%236a3df0'/%3E%3Ctext%20x='32'%20y='44'%20text-anchor='middle'%20font-family='Arial,sans-serif'%20font-weight='900'%20font-size='38'%20fill='%23ffb423'%3E%3F%3C/text%3E%3C/svg%3E";
+---
+
+<!doctype html>
+<html lang={seo.htmlLang} dir={seo.dir} data-lang={seo.lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>{seo.title}</title>
+    <meta name="description" content={seo.description} />
+    <meta name="keywords" content={seo.keywords} />
+    <meta name="author" content={seo.author} />
+    <meta name="robots" content={seo.robots} />
+    <meta name="theme-color" content="#fff4e4" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#130e25" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light dark" />
+
+    <link rel="canonical" href={seo.canonical} />
+    {seo.alternates.map((alternate) => (
+      <link rel="alternate" hreflang={alternate.hreflang} href={alternate.href} />
+    ))}
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={seo.canonical} />
+    <meta property="og:title" content={seo.ogTitle} />
+    <meta property="og:description" content={seo.ogDescription} />
+    <meta property="og:site_name" content={seo.siteName} />
+    <meta property="og:locale" content={seo.ogLocale} />
+    {seo.ogLocaleAlternates.map((locale) => (
+      <meta property="og:locale:alternate" content={locale} />
+    ))}
+    <meta property="og:image" content={seo.image.url} />
+    <meta property="og:image:width" content={String(seo.image.width)} />
+    <meta property="og:image:height" content={String(seo.image.height)} />
+    <meta property="og:image:type" content={seo.image.type} />
+    <meta property="og:image:alt" content={seo.image.alt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={seo.twitterTitle} />
+    <meta name="twitter:description" content={seo.twitterDescription} />
+    <meta name="twitter:image" content={seo.image.url} />
+
+    <script type="application/ld+json" set:html={jsonLd} />
+
+    <link rel="icon" href={FAVICON_DATA} />
+    <link rel="icon" type="image/svg+xml" href={base + 'favicon.svg'} />
+    <link rel="manifest" href={base + 'manifest.webmanifest'} />
+    <script is:inline define:vars={{ base, dev }}>
+      /*
+       * Offline support: production registers the service worker after load.
+       * Development never registers it, and clears any registration and cache
+       * left by an older build so Vite's live source modules are never served
+       * stale (which would break the page after an edit).
+       */
+      if ('serviceWorker' in navigator) {
+        if (dev) {
+          if ('caches' in window) {
+            caches.keys().then((keys) => Promise.all(keys.map((key) => caches.delete(key)))).catch(() => {});
+          }
+          navigator.serviceWorker
+            .getRegistrations()
+            .then((regs) => Promise.all(regs.map((reg) => reg.unregister())))
+            .catch(() => {});
+        } else {
+          window.addEventListener('load', () => {
+            navigator.serviceWorker.register(base + 'sw.js', { updateViaCache: 'none' }).catch(() => {});
+          });
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

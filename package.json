@@ -1,0 +1,20 @@
+{
+  "name": "hunch-ai",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hunch AI — a daily game of twenty questions, with AI-written secrets on every retry.",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "test": "node --test tests/*.test.js",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "astro": "^7.5.3"
+  }
+}

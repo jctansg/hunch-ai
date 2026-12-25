@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+import { PREFIXED_LOCALES } from '../../lib/locales.js';
+import Hunch from '../../pageComponents/Hunch.astro';
+
+/** One static page per non-English language: /zh/, /es/, /vi/, ... */
+export function getStaticPaths() {
+  return PREFIXED_LOCALES.map((locale) => ({
+    params: { locale: locale.prefix },
+    props: { lang: locale.code },
+  }));
+}
+
+const { lang } = Astro.props;
+---
+
+<Base lang={lang}>
+  <Hunch lang={lang} />
+</Base>

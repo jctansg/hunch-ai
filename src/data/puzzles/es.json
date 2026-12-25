@@ -1,0 +1,803 @@
+{
+  "umbrella": {
+    "name": "paraguas",
+    "article": "un",
+    "aliases": [
+      "paraguas",
+      "sombrilla",
+      "parasol",
+      "quitasol",
+      "umbrella",
+      "umbrellas",
+      "brolly",
+      "rain umbrella"
+    ],
+    "category": "Algo que llevas contigo",
+    "facts": [
+      "Una cubierta de tela impermeable tensada sobre varillas metálicas plegables alrededor de un mástil central, que se sostiene por encima de la cabeza.",
+      "Sirve para resguardarse de la lluvia; una versión para el sol (el parasol) da sombra.",
+      "Abierto, es una cúpula redonda; cerrado, es un palo largo y fino, y los plegables se reducen lo suficiente para caber en un bolso.",
+      "En el antiguo Egipto, Asiria y China se usaban sombrillas parecidas hace miles de años.",
+      "Los hay de todos los colores; el negro liso es un clásico.",
+      "Es uno de los objetos que más a menudo se olvidan en autobuses y trenes.",
+      "Se dice que abrirlo bajo techo trae mala suerte."
+    ]
+  },
+  "penguin": {
+    "name": "pingüino",
+    "article": "un",
+    "aliases": [
+      "pingüino",
+      "pingüinos",
+      "pingüino emperador",
+      "pingüino rey",
+      "penguin",
+      "penguins",
+      "emperor penguin",
+      "king penguin"
+    ],
+    "category": "Un animal",
+    "facts": [
+      "Un ave marina que no puede volar: sus alas son aletas rígidas que usa para nadar.",
+      "Vive en la mitad sur del mundo, desde la Antártida hasta Sudáfrica, Sudamérica, Australia y las Galápagos.",
+      "Negro por detrás y blanco por delante; hay unas 18 especies, desde 30 cm de alto hasta más de un metro (el emperador).",
+      "Come peces, kril y calamares, y algunas especies se sumergen a cientos de metros de profundidad.",
+      "En tierra camina erguido con un balanceo y se desliza sobre la barriga por el hielo.",
+      "Cría en enormes colonias ruidosas que huelen mucho a excrementos.",
+      "Sus plumas son cortas, densas e impermeables, no esponjosas."
+    ]
+  },
+  "pineapple": {
+    "name": "piña",
+    "article": "una",
+    "aliases": [
+      "piña",
+      "piñas",
+      "ananá",
+      "ananás",
+      "pineapple",
+      "pineapples",
+      "ananas",
+      "pine apple"
+    ],
+    "category": "Algo que se come",
+    "facts": [
+      "Una fruta tropical de piel dura, espinosa y con dibujo de rombos, coronada por hojas rígidas y afiladas.",
+      "Dentro tiene una pulpa dulce, jugosa y de color amarillo dorado alrededor de un corazón duro.",
+      "Crece en el centro de una planta baja y espinosa, una fruta cada vez, y tarda más de un año en madurar.",
+      "Se originó en Sudamérica; hoy Costa Rica y Filipinas cultivan muchas.",
+      "Contiene una enzima, la bromelina, que descompone las proteínas y hace que la lengua cosquillee.",
+      "Una piña madura desprende un olor dulce en la base.",
+      "Se come fresca, en zumo, horneada en pasteles y (para horror de algunos) sobre la pizza."
+    ]
+  },
+  "lighthouse": {
+    "name": "faro",
+    "article": "un",
+    "aliases": [
+      "faro",
+      "faros",
+      "torre de luz",
+      "torre faro",
+      "lighthouse",
+      "lighthouses",
+      "beacon tower",
+      "light house"
+    ],
+    "category": "Un lugar",
+    "facts": [
+      "Una torre alta en una costa o isla con una potente lámpara en lo alto que guía a los barcos de noche.",
+      "Cada uno destella con su propio patrón para que los marineros sepan cuál están viendo.",
+      "Una gran lente de vidrio en la linterna de la cima concentra el haz para que se vea a muchos kilómetros mar adentro.",
+      "La mayoría están pintados de blanco, a menudo con franjas rojas o negras, para que destaquen de día; muchos tienen además una sirena de niebla.",
+      "Uno antiguo, el Faro de Alejandría, fue una de las Siete Maravillas del Mundo.",
+      "Antaño vivían fareros en ellos; casi todos funcionan ahora automáticamente con electricidad.",
+      "Muchos son torres redondas de piedra, ladrillo o hierro fundido, y algunos se pueden visitar."
+    ]
+  },
+  "bicycle": {
+    "name": "bicicleta",
+    "article": "una",
+    "aliases": [
+      "bicicleta",
+      "bicicletas",
+      "bici",
+      "biciclo",
+      "bicycle",
+      "bicycles",
+      "bike",
+      "bikes"
+    ],
+    "category": "Un invento",
+    "facts": [
+      "Una máquina de dos ruedas que se monta empujando los pedales; una cadena hace girar la rueda trasera.",
+      "La primera, fabricada en Alemania en 1817, no tenía pedales: quienes la montaban se impulsaban con los pies.",
+      "Tiene manillar para dirigir, frenos y un asiento llamado sillín.",
+      "Su cuadro suele ser de metal (acero o aluminio), a veces de fibra de carbono, y hay de todos los colores.",
+      "La gente las usa para desplazarse, divertirse, hacer ejercicio y competir; algunas llevan timbre y luces.",
+      "Cada año se fabrican más bicicletas que coches; algunas tienen ahora motores eléctricos."
+    ]
+  },
+  "octopus": {
+    "name": "pulpo",
+    "article": "un",
+    "aliases": [
+      "pulpo",
+      "pulpos",
+      "octópodo",
+      "octópodos",
+      "octopus",
+      "octopuses",
+      "octopi",
+      "octopodes"
+    ],
+    "category": "Un animal",
+    "facts": [
+      "Un animal marino de cuerpo blando con ocho brazos cubiertos de ventosas y sin ningún hueso.",
+      "Tiene tres corazones y sangre azul.",
+      "Puede cambiar de color y de textura de la piel en un instante para camuflarse, y expulsa tinta oscura para escapar.",
+      "Es muy listo: abre tarros, resuelve rompecabezas y carga conchas para esconderse en ellas.",
+      "Tiene un pico duro y afilado y come cangrejos, mariscos y peces.",
+      "Puede colarse por cualquier hueco más grande que su pico; la especie más grande mide más de cuatro metros de un extremo a otro.",
+      "Se come en muchos lugares, desde el Mediterráneo hasta Japón y Corea."
+    ]
+  },
+  "candle": {
+    "name": "vela",
+    "article": "una",
+    "aliases": [
+      "vela",
+      "velas",
+      "bujía",
+      "candela",
+      "candle",
+      "candles",
+      "tealight",
+      "tea light"
+    ],
+    "category": "Algo en el hogar",
+    "facts": [
+      "Un palo o bloque de cera con una mecha de cuerda en el centro; encendida, la llama derrite y quema la cera.",
+      "Da luz y un poco de calor, y alumbró las casas durante miles de años antes de la luz eléctrica.",
+      "Se fabrica con parafina, cera de abejas, soja u otras ceras, en todos los colores, y muchas son aromáticas.",
+      "Las hay en forma de cirios altos y finos, pilares gruesos, pequeñas velas de té y velas dentro de tarros de cristal.",
+      "La gente las sopla en las tartas de cumpleaños y las enciende en fiestas, cenas y apagones.",
+      "La llama puede quemarte, así que nunca se debe dejar sola."
+    ]
+  },
+  "volcano": {
+    "name": "volcán",
+    "article": "un",
+    "aliases": [
+      "volcán",
+      "volcanes",
+      "monte volcánico",
+      "volcano",
+      "volcanoes",
+      "volcanos",
+      "volcanic mountain"
+    ],
+    "category": "Un lugar",
+    "facts": [
+      "Una abertura en la corteza terrestre por donde la roca fundida (magma), la ceniza y los gases salen expulsados o rezuman.",
+      "A menudo es una montaña en forma de cono formada por capas de lava y ceniza enfriadas.",
+      "Puede estar activo, dormido (inactivo) o extinto.",
+      "La lava puede superar los 1000 °C y brilla de color naranja y rojo; sus gases huelen a huevos podridos.",
+      "Muchos se encuentran alrededor del «Cinturón de Fuego» del Pacífico; algunos están bajo el mar, y islas como Hawái e Islandia se formaron gracias a ellos.",
+      "Una erupción puede ser mortal, pero el suelo volcánico es muy fértil.",
+      "La obsidiana, un vidrio natural negro y brillante, se forma cuando la lava se enfría muy deprisa."
+    ]
+  },
+  "popcorn": {
+    "name": "palomitas de maíz",
+    "article": "unas",
+    "aliases": [
+      "palomitas",
+      "palomitas de maíz",
+      "rosetas de maíz",
+      "pochoclo",
+      "popcorn",
+      "popcorns",
+      "pop corn",
+      "popped corn"
+    ],
+    "category": "Algo que se come",
+    "facts": [
+      "Un aperitivo hecho con granos de un tipo especial de maíz que se inflan y estallan al calentarse.",
+      "Cada grano contiene una gota de agua; el calor la convierte en vapor hasta que la cáscara dura estalla con un «pop».",
+      "El grano se da la vuelta y se convierte en una nube ligera, blanca y crujiente.",
+      "Se come con sal, con mantequilla o dulce, con caramelo o azúcar, y huele muy fuerte mientras estalla.",
+      "Es el aperitivo clásico del cine.",
+      "En América ya se hacían palomitas hace miles de años.",
+      "A veces se llama «solteronas» a los granos que nunca estallan."
+    ]
+  },
+  "telescope": {
+    "name": "telescopio",
+    "article": "un",
+    "aliases": [
+      "telescopio",
+      "telescopios",
+      "catalejo",
+      "anteojo",
+      "telescope",
+      "telescopes",
+      "spyglass",
+      "spy glass"
+    ],
+    "category": "Un invento",
+    "facts": [
+      "Un instrumento que hace que las cosas lejanas se vean más grandes y cercanas, mediante lentes o espejos curvos.",
+      "Los primeros se fabricaron en los Países Bajos en 1608; Galileo dirigió uno hacia el cielo en 1609 y vio lunas alrededor de Júpiter.",
+      "Suele ser un tubo largo sobre un soporte o trípode, y se mira por un ocular en uno de los extremos.",
+      "Los gigantes están en observatorios con cúpula en las cumbres de las montañas, y algunos se lanzan al espacio.",
+      "La gente los usa para observar las estrellas de noche, para la astronomía y para mirar aves o barcos; uno pequeño de mano es un catalejo.",
+      "Mirar el Sol a través de uno puede dejarte ciego."
+    ]
+  },
+  "cactus": {
+    "name": "cactus",
+    "article": "un",
+    "aliases": [
+      "cacto",
+      "cactos",
+      "saguaro",
+      "chumbera",
+      "higo chumbo",
+      "cactus",
+      "cacti",
+      "cactuses"
+    ],
+    "category": "Un ser vivo",
+    "facts": [
+      "Una planta espinosa de lugares secos, sobre todo de América, que almacena agua en un tallo grueso, ceroso y verde.",
+      "Sus espinas son hojas transformadas por la evolución: lo protegen de los animales y le dan sombra frente al sol.",
+      "Algunos son pequeños y redondos como una pelota; el saguaro crece como una columna alta con brazos, de más de 12 metros de altura.",
+      "Muchos tienen flores llamativas y algunos tienen frutos dulces.",
+      "Algunos se comen, como el higo chumbo y las pencas de nopal.",
+      "Es una planta de interior muy popular porque necesita muy poca agua, y las tiendas de jardinería las venden.",
+      "Sus espinas pueden pincharte y hacerte daño."
+    ]
+  },
+  "piano": {
+    "name": "piano",
+    "article": "un",
+    "aliases": [
+      "pianos",
+      "pianoforte",
+      "piano de cola",
+      "piano vertical",
+      "piano",
+      "grand piano",
+      "upright piano"
+    ],
+    "category": "Algo que se toca",
+    "facts": [
+      "Un gran instrumento musical con un teclado de 88 teclas blancas y negras.",
+      "Al pulsar una tecla, un martillo recubierto de fieltro golpea unas cuerdas de acero tensas en el interior.",
+      "Se inventó en Italia alrededor de 1700; su nombre completo, pianoforte, significa «suave-fuerte».",
+      "Los hay en versión vertical, altos y pegados a la pared, o de cola, largos, sobre tres patas y con una tapa que se levanta.",
+      "La caja es de madera, a menudo negra brillante, alrededor de un pesado armazón de hierro, así que pesa mucho; muchos descansan sobre pequeñas ruedas.",
+      "Los pedales de abajo cambian cómo suenan las notas; también existen versiones eléctricas digitales."
+    ]
+  },
+  "honeybee": {
+    "name": "abeja melífera",
+    "article": "una",
+    "aliases": [
+      "abeja",
+      "abeja de la miel",
+      "abeja obrera",
+      "abeja reina",
+      "honeybee",
+      "honeybees",
+      "bee",
+      "bees"
+    ],
+    "category": "Un animal",
+    "facts": [
+      "Un pequeño insecto volador que vive en una gran colonia con una reina, miles de obreras y algunos zánganos.",
+      "Recolecta néctar y polen de las flores y, al hacerlo, poliniza los cultivos.",
+      "Produce miel y cera de abejas, y construye una colmena de celdas de cera de seis lados.",
+      "Tiene rayas de color amarillo dorado y negro, y su cuerpo está cubierto de pelillos diminutos.",
+      "Una obrera puede picar una sola vez y luego muere; hace una «danza del abdomen» para indicar a las demás dónde están las flores.",
+      "Zumba porque sus alas baten unas 200 veces por segundo; los apicultores guardan las colonias en colmenas de madera."
+    ]
+  },
+  "snowman": {
+    "name": "muñeco de nieve",
+    "article": "un",
+    "aliases": [
+      "muñeco de nieve",
+      "muñecos de nieve",
+      "hombre de nieve",
+      "figura de nieve",
+      "snowman",
+      "snowmen",
+      "snow man",
+      "snowperson"
+    ],
+    "category": "Algo que hace la gente",
+    "facts": [
+      "Una figura hecha con dos o tres grandes bolas de nieve compacta apiladas una sobre otra.",
+      "Suele llevar una zanahoria como nariz, carbón o piedras como ojos y botones, ramas como brazos y, a menudo, un gorro y una bufanda.",
+      "La gente lo construye por diversión en los días de nieve, y se derrite cuando llega el buen tiempo.",
+      "La nieve se compacta mejor cuando está un poco húmeda, cerca del punto de congelación.",
+      "Se construyen desde al menos la Edad Media.",
+      "Es blanco, redondo y suele medir más o menos como un niño o un adulto pequeño."
+    ]
+  },
+  "toothbrush": {
+    "name": "cepillo de dientes",
+    "article": "un",
+    "aliases": [
+      "cepillo de dientes",
+      "cepillos de dientes",
+      "cepillo dental",
+      "cepillo eléctrico",
+      "toothbrush",
+      "toothbrushes",
+      "tooth brush",
+      "electric toothbrush"
+    ],
+    "category": "Algo en el hogar",
+    "facts": [
+      "Un pequeño cepillo con un mango largo para limpiar los dientes, que se usa con pasta de dientes, normalmente dos veces al día.",
+      "El mango suele ser de plástico, a veces de bambú, y hay de todos los colores; las cerdas suelen ser de nailon.",
+      "A finales del siglo XV ya se fabricaban en China cepillos de dientes con cerdas; antes de eso, la gente masticaba ramitas.",
+      "Los eléctricos zumban y hacen girar o vibrar las cerdas.",
+      "Los dentistas dicen que hay que cambiarlo aproximadamente cada tres meses.",
+      "Se guarda en el baño, a menudo de pie en un vaso junto al lavabo."
+    ]
+  },
+  "library": {
+    "name": "biblioteca",
+    "article": "una",
+    "aliases": [
+      "biblioteca",
+      "bibliotecas",
+      "biblioteca pública",
+      "library",
+      "libraries",
+      "public library"
+    ],
+    "category": "Un lugar",
+    "facts": [
+      "Un edificio o sala lleno de libros y otros medios que la gente puede leer allí o tomar prestados gratis.",
+      "Los libros están en estanterías ordenados por tema o autor, y un bibliotecario te ayuda a encontrar cosas.",
+      "Normalmente necesitas un carné de biblioteca para tomar prestado, y debes devolver las cosas antes de la fecha de vencimiento.",
+      "Es conocida por ser silenciosa, y los libros viejos le dan un olor particular.",
+      "La antigua Biblioteca de Alejandría fue una de las más famosas.",
+      "Muchas también prestan películas y juegos, tienen ordenadores y organizan clubes de lectura y eventos."
+    ]
+  },
+  "mushroom": {
+    "name": "hongo",
+    "article": "un",
+    "aliases": [
+      "hongo",
+      "hongos",
+      "seta",
+      "setas",
+      "champiñón",
+      "mushroom",
+      "mushrooms",
+      "toadstool"
+    ],
+    "category": "Algo de la naturaleza",
+    "facts": [
+      "El cuerpo fructífero de un hongo. Los hongos no son ni plantas ni animales, sino un reino propio.",
+      "Suele tener un tallo y un sombrero en forma de paraguas, con láminas o poros debajo que liberan esporas.",
+      "Crece en lugares húmedos y sombreados: el suelo del bosque, troncos en descomposición y céspedes después de la lluvia.",
+      "Muchas clases se comen, como el champiñón, la shiitake y el portobello, y se cocinan como una verdura; algunos silvestres son mortalmente venenosos.",
+      "La mayor parte del organismo es una red oculta de filamentos subterráneos; el hongo que vemos es solo la parte que brota.",
+      "La mayoría son blancos, marrones o beis; unos pocos son de color rojo vivo con manchas blancas.",
+      "Es blando y tiene un olor a tierra."
+    ]
+  },
+  "hot-air-balloon": {
+    "name": "globo aerostático",
+    "article": "un",
+    "aliases": [
+      "globo aerostático",
+      "globos aerostáticos",
+      "globo de aire caliente",
+      "aeróstato",
+      "globo",
+      "hot air balloon",
+      "hot air balloons",
+      "balloon"
+    ],
+    "category": "Un invento",
+    "facts": [
+      "Una enorme bolsa de tela, la envoltura, con una cesta colgando debajo, que vuela calentando el aire de su interior con un quemador de gas.",
+      "El aire caliente es más ligero que el aire más frío que lo rodea, por eso el globo sube.",
+      "El piloto solo puede hacerlo subir o bajar; el viento decide hacia dónde viaja.",
+      "El primer vuelo con personas fue en París en 1783.",
+      "La cesta suele ser de mimbre trenzado; la envoltura es de nailon brillante, a menudo de muchos colores, y más alta que una casa.",
+      "El quemador ruge y brilla; la gente monta en ellos al amanecer para disfrutar de las vistas y en festivales."
+    ]
+  },
+  "giraffe": {
+    "name": "jirafa",
+    "article": "una",
+    "aliases": [
+      "jirafa",
+      "jirafas",
+      "girafa",
+      "giraffe",
+      "giraffes",
+      "girafe"
+    ],
+    "category": "Un animal",
+    "facts": [
+      "El animal vivo más alto, de hasta unos 5,5 metros, con un cuello muy largo y patas largas.",
+      "Vive en las sabanas herbosas de África.",
+      "Su pelaje tiene manchas de color marrón anaranjado separadas por líneas claras, y cada patrón es distinto.",
+      "Come hojas de árboles altos, sobre todo acacias, con una larga lengua oscura.",
+      "Su cuello tiene siete vértebras, el mismo número que el tuyo.",
+      "Es mayormente callada, pero puede zumbar y resoplar; corre rápido y da patadas lo bastante fuertes como para defenderse de un león.",
+      "Tiene dos pequeños bultos peludos parecidos a cuernos en la cabeza, llamados osiconos."
+    ]
+  },
+  "pizza": {
+    "name": "pizza",
+    "article": "una",
+    "aliases": [
+      "pizza",
+      "pizzas",
+      "piza",
+      "pizas",
+      "pizza pie"
+    ],
+    "category": "Algo que se come",
+    "facts": [
+      "Una base de pan plana y redonda cubierta de salsa de tomate y queso, normalmente mozzarella, horneada en un horno muy caliente.",
+      "La pizza que conocemos tomó forma en Nápoles, Italia, en los siglos XVIII y XIX.",
+      "Los ingredientes varían sin fin: albahaca, pepperoni, champiñones, aceitunas, pimientos.",
+      "Se corta en porciones triangulares y a menudo se entrega caliente en una caja de cartón cuadrada.",
+      "Un horno de leña puede hornear una en unos 90 segundos.",
+      "Huele de maravilla y es una de las comidas más populares del mundo."
+    ]
+  },
+  "compass": {
+    "name": "brújula",
+    "article": "una",
+    "aliases": [
+      "brújula",
+      "brújulas",
+      "compás magnético",
+      "compás",
+      "compass",
+      "compasses",
+      "magnetic compass"
+    ],
+    "category": "Un invento",
+    "facts": [
+      "Un pequeño instrumento con una aguja imantada que gira sola hasta señalar el norte.",
+      "Funciona porque la propia Tierra es un imán gigante.",
+      "Suele ser una caja redonda con un dial marcado con N, E, S y O, bajo un cristal o plástico transparente.",
+      "Se inventó en China, y los navegantes ya se guiaban por ella hace unos 900 años.",
+      "Los excursionistas y navegantes usan una junto con un mapa; los teléfonos llevan una digital incorporada.",
+      "Un imán colocado cerca engañará a la aguja."
+    ]
+  },
+  "rainbow": {
+    "name": "arcoíris",
+    "article": "un",
+    "aliases": [
+      "arcoíris",
+      "arcosíris",
+      "arco iris",
+      "rainbow",
+      "rainbows",
+      "rain bow"
+    ],
+    "category": "Algo de la naturaleza",
+    "facts": [
+      "Un arco de colores en el cielo: rojo, naranja, amarillo, verde, azul, índigo y violeta.",
+      "Aparece cuando la luz del sol atraviesa gotas de lluvia, que desvían y separan la luz en sus colores.",
+      "Se ve con el Sol detrás de ti y la lluvia delante, a menudo justo después de un chubasco.",
+      "En realidad es un círculo completo; desde el suelo, el horizonte oculta la parte inferior.",
+      "A veces aparece un segundo arco más tenue por encima, con los colores invertidos.",
+      "Está hecho de luz, no es algo que puedas tocar, y se mueve contigo, así que nunca puedes alcanzarlo."
+    ]
+  },
+  "scissors": {
+    "name": "tijeras",
+    "article": "unas",
+    "aliases": [
+      "tijeras",
+      "tijera",
+      "tijeras de cortar",
+      "scissors",
+      "scissor",
+      "pair of scissors"
+    ],
+    "category": "Una herramienta",
+    "facts": [
+      "Una herramienta de corte con dos hojas metálicas unidas por un pivote; se abre y se cierra metiendo los dedos y el pulgar en los agujeros.",
+      "Corta papel, tela, pelo e hilo con un sonido de tijeretazo.",
+      "Los antiguos egipcios usaban unas de resorte hace más de 3000 años; los romanos usaban unas con pivote como las de hoy.",
+      "Los mangos suelen ser de plástico de colores; las de niños tienen las puntas redondeadas.",
+      "Las de zurdos tienen las hojas al revés.",
+      "Las hojas son afiladas, así que nunca debes correr con ellas."
+    ]
+  },
+  "owl": {
+    "name": "búho",
+    "article": "un",
+    "aliases": [
+      "búho",
+      "búhos",
+      "lechuza",
+      "lechuzas",
+      "mochuelo",
+      "owl",
+      "owls",
+      "barn owl"
+    ],
+    "category": "Un animal",
+    "facts": [
+      "Un ave rapaz que caza principalmente de noche.",
+      "Tiene grandes ojos orientados hacia delante en una cara plana y redonda, un pico curvado y garras afiladas.",
+      "Puede girar la cabeza casi tres cuartas partes de una vuelta completa.",
+      "Sus plumas suaves y de bordes flecados le permiten volar casi en silencio.",
+      "Come ratones, topillos, insectos y peces, se traga las presas enteras y escupe bolas de pelo y huesos.",
+      "Ulula o chilla; hay unas 250 especies, en todos los continentes excepto la Antártida.",
+      "Sus plumas son marrones, grises o, en el caso del búho nival del Ártico, blancas."
+    ]
+  },
+  "refrigerator": {
+    "name": "refrigerador",
+    "article": "un",
+    "aliases": [
+      "refrigerador",
+      "refrigeradores",
+      "nevera",
+      "heladera",
+      "frigorífico",
+      "refrigerator",
+      "refrigerators",
+      "fridge"
+    ],
+    "category": "Un invento",
+    "facts": [
+      "Un gran electrodoméstico de cocina que mantiene la comida fría, a unos 4 °C, para que dure más.",
+      "Bombea un refrigerante que absorbe el calor del interior y lo libera por la parte de atrás.",
+      "Suele tener un compartimento congelador, por debajo de -18 °C.",
+      "La luz se enciende al abrir la puerta y el aparato zumba suavemente mientras funciona.",
+      "Los refrigeradores domésticos eléctricos se hicieron comunes en las décadas de 1920 y 1930; antes de eso, unas cajas llamadas neveras de hielo contenían bloques de hielo.",
+      "Suele ser blanco o de acero inoxidable, más o menos de la altura de una persona, y la gente pega imanes y notas en la puerta."
+    ]
+  },
+  "carrot": {
+    "name": "zanahoria",
+    "article": "una",
+    "aliases": [
+      "zanahoria",
+      "zanahorias",
+      "carrot",
+      "carrots"
+    ],
+    "category": "Algo que se come",
+    "facts": [
+      "Una hortaliza de raíz: larga, puntiaguda y normalmente naranja, con hojas verdes plumosas en la parte superior.",
+      "Crece bajo tierra y se arranca para cosecharla.",
+      "Es crujiente en crudo y un poco dulce, aún más dulce cuando se cocina.",
+      "Está llena de betacaroteno, que el cuerpo transforma en vitamina A.",
+      "Las primeras zanahorias eran moradas o amarillas; las naranjas se hicieron comunes en el siglo XVII.",
+      "A los conejos y a los caballos les encantan, y a menudo sirve de nariz para un muñeco de nieve."
+    ]
+  },
+  "desert": {
+    "name": "desierto",
+    "article": "un",
+    "aliases": [
+      "desierto",
+      "desiertos",
+      "desert",
+      "deserts"
+    ],
+    "category": "Un lugar",
+    "facts": [
+      "Un lugar donde llueve o nieva muy poco: menos de unos 250 mm al año.",
+      "La gente imagina dunas de arena, pero la mayoría de los desiertos son de roca y grava.",
+      "Muchos son abrasadores de día y fríos de noche, y algunos son fríos todo el año: la Antártida es el mayor desierto de todos; el Sáhara es el mayor desierto cálido.",
+      "Plantas como los cactus y animales como los camellos viven allí con muy poca agua.",
+      "Un oasis es un lugar del desierto donde el agua llega a la superficie.",
+      "Su calor y la falta de agua pueden ser peligrosos para los viajeros."
+    ]
+  },
+  "kite": {
+    "name": "cometa",
+    "article": "una",
+    "aliases": [
+      "cometa",
+      "cometas",
+      "papalote",
+      "barrilete",
+      "volantín",
+      "kite",
+      "kites"
+    ],
+    "category": "Algo con lo que se juega",
+    "facts": [
+      "Un armazón ligero cubierto de papel, tela o plástico, que se hace volar con el viento sujeto al extremo de una cuerda larga.",
+      "Suele tener forma de rombo, con una cola larga que lo mantiene estable.",
+      "Se inventó en China hace más de 2000 años; los armazones eran de bambú o madera.",
+      "La gente los hace volar por diversión en días de viento en playas, parques y colinas, y muchos países celebran festivales de cometas.",
+      "Los hay de todos los colores; los grandes se pueden dirigir con dos líneas para hacer acrobacias, y aletean y zumban con el viento.",
+      "Nunca deben volarse cerca de cables eléctricos."
+    ]
+  },
+  "snail": {
+    "name": "caracol",
+    "article": "un",
+    "aliases": [
+      "caracol",
+      "caracoles",
+      "caracol de jardín",
+      "caracol marino",
+      "escargot",
+      "snail",
+      "snails"
+    ],
+    "category": "Un animal",
+    "facts": [
+      "Un pequeño animal de cuerpo blando, un molusco, con una concha espiral enrollada en la espalda.",
+      "Se desliza despacio sobre un único pie musculoso y deja un rastro viscoso.",
+      "Tiene dos pares de tentáculos, con ojos en las puntas de los más largos.",
+      "Los caracoles de jardín comen plantas y salen de noche y después de la lluvia; cuando hace sequía se sellan dentro de la concha.",
+      "Viven en tierra, en estanques y en el mar; unos pocos caracoles marinos, como los caracoles cono, cazan peces con veneno.",
+      "Algunas personas los tienen como mascota, y en Francia se comen como escargots."
+    ]
+  },
+  "cheese": {
+    "name": "queso",
+    "article": "un",
+    "aliases": [
+      "queso",
+      "quesos",
+      "cheese",
+      "cheeses"
+    ],
+    "category": "Algo que se come",
+    "facts": [
+      "Un alimento hecho con leche (de vaca, cabra, oveja o búfalo) que se cuaja, se escurre y a menudo se cura.",
+      "Hay miles de clases: cheddar duro, brie blando, quesos azules con vetas de moho, suizo con agujeros.",
+      "A menudo se hace en grandes ruedas redondas y luego se corta en porciones o bloques.",
+      "Suele ser de color amarillo pálido o blanco, y algunos tipos tienen un olor muy fuerte.",
+      "La gente lo lleva haciendo más de 7000 años.",
+      "Casi todos los refrigeradores tienen algo, y va en sándwiches, pasta y pizza."
+    ]
+  },
+  "mirror": {
+    "name": "espejo",
+    "article": "un",
+    "aliases": [
+      "espejo",
+      "espejos",
+      "mirror",
+      "mirrors",
+      "looking glass"
+    ],
+    "category": "Algo en el hogar",
+    "facts": [
+      "Una lámina de vidrio con un recubrimiento metálico brillante por detrás que refleja la luz, de modo que puedes ver tu reflejo.",
+      "Muestra todo invertido, la izquierda a la derecha.",
+      "Cuelga en baños, dormitorios y pasillos, y los coches llevan el suyo; los hay desde el tamaño de bolsillo hasta el de cuerpo entero.",
+      "Hace mucho tiempo se usaba piedra pulida o bronce; los de vidrio llegaron mucho después.",
+      "Se dice que romper uno trae siete años de mala suerte, y los trozos rotos son afilados.",
+      "Los curvados funcionan dentro de telescopios, periscopios y cámaras."
+    ]
+  },
+  "iceberg": {
+    "name": "iceberg",
+    "article": "un",
+    "aliases": [
+      "iceberg",
+      "icebergs",
+      "témpano de hielo",
+      "témpanos de hielo",
+      "ice berg"
+    ],
+    "category": "Algo de la naturaleza",
+    "facts": [
+      "Un enorme trozo de hielo de agua dulce que se ha desprendido de un glaciar o de una plataforma de hielo y flota en el mar.",
+      "Alrededor de nueve décimas partes están ocultas bajo el agua: «la punta del iceberg».",
+      "Se desplaza a la deriva en las corrientes oceánicas de los mares fríos del Ártico y la Antártida.",
+      "Es blanco o azul; el hielo más antiguo y denso parece azul profundo, y sus bordes pueden ser irregulares.",
+      "Algunos son tan grandes como una ciudad; crujen, gimen y burbujean al derretirse, y dejan escapar aire antiguo atrapado.",
+      "Es un peligro para los barcos: uno hundió el Titanic en 1912."
+    ]
+  },
+  "camera": {
+    "name": "cámara",
+    "article": "una",
+    "aliases": [
+      "cámara",
+      "cámaras",
+      "cámara fotográfica",
+      "cámara de fotos",
+      "camera",
+      "cameras",
+      "digital camera",
+      "photo camera"
+    ],
+    "category": "Un invento",
+    "facts": [
+      "Un dispositivo que toma fotografías dejando pasar la luz a través de una lente de vidrio hasta una película o un sensor digital.",
+      "La fotografía más antigua que se conserva se tomó en Francia en la década de 1820.",
+      "Su obturador se abre con un clic durante una fracción de segundo, y muchas tienen flash.",
+      "Suele ser negra, desde las de bolsillo hasta las grandes profesionales con lentes intercambiables.",
+      "La mayoría de los teléfonos llevan ahora varias incorporadas, y la mayoría funciona con baterías.",
+      "La gente usa una para registrar vacaciones, noticias, arte y momentos familiares."
+    ]
+  },
+  "frog": {
+    "name": "rana",
+    "article": "una",
+    "aliases": [
+      "rana",
+      "ranas",
+      "rana arbórea",
+      "rana toro",
+      "frog",
+      "frogs",
+      "tree frog",
+      "bullfrog"
+    ],
+    "category": "Un animal",
+    "facts": [
+      "Un pequeño anfibio de piel lisa y húmeda, con largas patas traseras para saltar y patas con membranas para nadar.",
+      "Nace de un huevo en el agua como un renacuajo con cola y luego le crecen las patas.",
+      "Atrapa insectos y otros animales pequeños con una lengua larga y pegajosa.",
+      "Croa, sobre todo de noche y en la época de cría.",
+      "Suele ser verde o marrón; algunas ranas tropicales de colores vivos son venenosas al tacto.",
+      "Respira en parte a través de la piel, vive en todos los continentes excepto la Antártida, y algunas personas tienen una como mascota.",
+      "Las ancas de rana se comen en algunos países, como Francia."
+    ]
+  },
+  "pillow": {
+    "name": "almohada",
+    "article": "una",
+    "aliases": [
+      "almohada",
+      "almohadas",
+      "almohadón",
+      "almohadones",
+      "pillow",
+      "pillows"
+    ],
+    "category": "Algo en el hogar",
+    "facts": [
+      "Una bolsa blanda de tela rellena de plumas, plumón, espuma o fibras, para apoyar la cabeza en la cama.",
+      "Suele ser rectangular y se mete en una funda de almohada extraíble de cualquier color.",
+      "Las encuentras en las camas cada noche, y cojines más pequeños en los sofás.",
+      "Los antiguos egipcios y mesopotamios usaban unas duras talladas en piedra o madera.",
+      "La gente organiza peleas de almohadas con ellas por diversión."
+    ]
+  },
+  "moon": {
+    "name": "luna",
+    "article": "una",
+    "aliases": [
+      "luna",
+      "lunas",
+      "luna llena",
+      "moon",
+      "full moon"
+    ],
+    "category": "Algo de la naturaleza",
+    "facts": [
+      "El único satélite natural de la Tierra, a unos 384.000 km de distancia, que gira alrededor de ella aproximadamente una vez al mes.",
+      "Es rocosa y de color gris blanquecino, cubierta de cráteres y oscuras llanuras polvorientas.",
+      "No emite luz propia: brilla con la luz del sol reflejada, pasando por fases desde la luna nueva hasta la llena.",
+      "Su atracción provoca las mareas del mar.",
+      "Doce astronautas caminaron sobre ella entre 1969 y 1972.",
+      "La misma cara mira siempre hacia la Tierra; a la luz del sol su superficie está ardiendo de calor y en la sombra está muy por debajo del punto de congelación.",
+      "Mide aproximadamente una cuarta parte del ancho de la Tierra."
+    ]
+  }
+}

@@ -1,0 +1,286 @@
+---
+/*
+ * Hunch AI page component: header (brand, AI status/connect, language
+ * selector, share, GitHub, AI settings), the game card (ready / play / done
+ * with the AI strip), footer icons (share, contact, GitHub), and the guess,
+ * AI settings and contact sheets. All visible static text is translated at
+ * build time with translate(lang, …); the browser script translates dynamic
+ * strings with t() from src/lib/i18n.js. The current locale's built-in secret
+ * translations are embedded as JSON in #puzzleOverrides so the client bundle
+ * carries only the locale that is on the page.
+ */
+import { translate } from '../lib/i18n.js';
+import { LANGS, localeOf, localizedHref } from '../lib/locales.js';
+import { CHIP_GROUPS } from '../lib/chips.js';
+import { MAX_TURNS } from '../lib/game.js';
+import { puzzleOverridesFor } from '../lib/puzzles-i18n.js';
+import { SITE } from '../content.js';
+
+const { lang = 'en' } = Astro.props;
+const t = (key, vars) => translate(lang, key, vars);
+const current = localeOf(lang);
+const puzzleOverrides = JSON.stringify(puzzleOverridesFor(lang) || {}).replace(/</g, '\\u003c');
+---
+
+<a class="skipLink" href="#card">{t('ready.play')}</a>
+
+<header class="topbar">
+  <div class="bar">
+    <div class="brand">
+      <span class="seal" aria-hidden="true">?</span>
+      <b class="brandName">{t('brand.name')}</b>
+    </div>
+    <div class="barRight">
+      <button class="statusPill" id="statusPill" type="button" hidden title={t('status.pillTitle')}>
+        <i></i><span id="statusText">{t('status.local')}</span>
+      </button>
+      <button class="btn primary connectBtn" id="connectBtn" type="button" hidden>
+        <svg class="connectIco" viewBox="5 1 14 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/></svg>
+        <span class="connectTxt">{t('connect.btn')}</span><span class="connectShort">AI</span>
+      </button>
+
+      <div class="lang-select" id="langSelect">
+        <button class="lang-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Language">
+          <span class="lang-full">{current.label}</span><span class="lang-code">{current.short}</span>
+          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <ul class="lang-menu" role="listbox" hidden>
+          {LANGS.map((l) => (
+            <li role="option" data-value={localizedHref(l.code)} data-full={l.label} data-code={l.short} data-lang={l.code} aria-selected={lang === l.code ? 'true' : 'false'}>{l.label}</li>
+          ))}
+        </ul>
+      </div>
+
+      <button class="shareBtn" id="shareBtn" type="button" aria-label={t('nav.share')} title={t('nav.share')}>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+        <span class="shareTxt">{t('nav.share')}</span>
+      </button>
+      <a class="iconBtn" href={SITE.github} target="_blank" rel="noopener" aria-label={t('nav.github')} title={t('nav.github')}>
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.75 2.69 1.25 3.34.95.11-.74.4-1.25.72-1.53-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+      </a>
+      <button class="iconBtn" id="settingsBtn" type="button" aria-label={t('settings.title')} title={t('status.pillTitle')} hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h7M16 7h4M4 17h3M12 17h8"/><circle cx="13.5" cy="7" r="2.2"/><circle cx="9.5" cy="17" r="2.2"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="app">
+  <h1 class="srOnly">{t('brand.name')}</h1>
+  <section class="card" id="card">
+    <header class="top">
+      <span class="badge" id="day"></span>
+      <span class="badge" id="countdown" title={t('ready.nextIn')} hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="10" x2="14" y1="2" y2="2" /><line x1="12" x2="15" y1="14" y2="11" /><circle cx="12" cy="14" r="8" /></svg>
+        <span id="wait"></span>
+      </span>
+    </header>
+
+    <!-- Ready: the day's hint, the rules, local stats and the start button. -->
+    <div id="ready">
+      <div class="hero">
+        <div class="heroHost" id="readyHost"></div>
+        <div class="heroTitle">
+          <p class="kicker" id="readyKicker"></p>
+          <h2>{t('ready.title')}</h2>
+          <span class="category" id="readyCat"></span>
+        </div>
+      </div>
+      <ol class="rules">
+        <li>{t('ready.rule1')}</li>
+        <li>{t('ready.rule2')}</li>
+        <li>{t('ready.rule3')}</li>
+      </ol>
+      <p class="meta">{t('ready.meta')}</p>
+      <button class="btn primary tall wide" id="start" type="button">{t('ready.play')}</button>
+      <div class="stats">
+        <div class="stat"><b id="stStreak">0</b><span>{t('stats.streak')}</span></div>
+        <div class="stat"><b id="stBest">0</b><span>{t('stats.best')}</span></div>
+        <div class="stat"><b id="stPlayed">0</b><span>{t('stats.played')}</span></div>
+        <div class="stat"><b id="stAvg">–</b><span>{t('stats.avg')}</span></div>
+      </div>
+    </div>
+
+    <!-- Play: the host, the turn log, the five chip tabs and the guess button. -->
+    <div id="play" hidden>
+      <div class="playHead">
+        <div class="playTitle">
+          <b id="playDay"></b>
+          <span id="playDate"></span>
+        </div>
+        <div class="meter">
+          <span class="meter-count"><b id="turnsUsed">0</b>/{MAX_TURNS}</span>
+          <div class="pips" id="pips" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="stage">
+        <div class="hostWrap" id="hostFace"></div>
+        <div class="bubble" id="bubble" aria-live="polite">
+          <p class="bubble-big" id="bubbleBig"></p>
+          <p class="bubble-small" id="bubbleSmall"></p>
+        </div>
+      </div>
+      <div class="hint-pill"><span id="hintCat"></span></div>
+      <ol class="log fade-y" id="log"></ol>
+      <div class="ask-panel" id="askPanel">
+        <div class="tabs" role="tablist" id="tabs">
+          {CHIP_GROUPS.map((group, index) => (
+            <button type="button" role="tab" class="tab" data-group={group.id} aria-selected={index === 0 ? 'true' : 'false'}>{t(group.labelKey)}</button>
+          ))}
+        </div>
+        <div class="chips fade-y" id="chips" role="tabpanel"></div>
+        <button type="button" class="btn pop big guess-btn" id="openGuess">
+          {t('play.guessBtn')}
+          <small id="turnsLeft"></small>
+        </button>
+      </div>
+    </div>
+
+    <!-- Done: the reveal, the facts, the shared result and the fresh-secret button. -->
+    <div id="done" hidden>
+      <div class="reveal">
+        <div class="reveal-emoji" id="revealEmoji" aria-hidden="true"></div>
+        <p class="kicker" id="revealKicker"></p>
+        <h2 class="reveal-name" id="revealName"></h2>
+        <p class="verdict" id="revealVerdict"></p>
+        <div class="strip" id="strip"></div>
+        <button type="button" class="btn pop big" id="shareResult">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+          {t('reveal.share')}
+        </button>
+      </div>
+      <section class="facts">
+        <h3>{t('reveal.factsTitle')}</h3>
+        <ul id="facts"></ul>
+      </section>
+      <p class="setBy" id="setBy"></p>
+      <button type="button" class="btn primary tall wide" id="newSecret">{t('reveal.newSecret')}</button>
+    </div>
+
+    <div class="aiStrip">
+      <span class="aiBadge" id="aiBadge">{t('ai.badgeLocal')}</span>
+      <span class="aiLine" id="aiLine"></span>
+      <button class="linkBtn" id="aiSettingsBtn" type="button">{t('ai.settingsBtn')}</button>
+    </div>
+  </section>
+</main>
+
+<footer class="siteFoot">
+  <div class="footIcons">
+    <button class="footIcon" id="footShare" type="button" aria-label={t('foot.share')} title={t('foot.share')}>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+    </button>
+    <button class="footIcon" id="contactBtn" data-contact-open type="button" aria-label={t('foot.contact')} title={t('foot.contact')}>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+    </button>
+    <a class="footIcon" href={SITE.github} target="_blank" rel="noopener" aria-label={t('foot.gh')} title={t('foot.gh')}>
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.75 2.69 1.25 3.34.95.11-.74.4-1.25.72-1.53-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+    </a>
+  </div>
+</footer>
+
+<!-- Guess sheet: typed guess input (native keyboard handles any script) -->
+<div class="sheet" id="guessSheet" hidden>
+  <div class="sheetBackdrop" data-close-guess></div>
+  <form class="sheetPanel guessPanel" id="guessForm" role="dialog" aria-modal="true" aria-labelledby="guessTitle" novalidate>
+    <div class="sheetHead">
+      <div>
+        <h2 id="guessTitle">{t('play.guessTitle')}</h2>
+      </div>
+      <button class="closeBtn" type="button" data-close-guess aria-label={t('settings.closeAria')} title={t('settings.closeAria')}>✕</button>
+    </div>
+    <input class="input guess-input" id="guessInput" type="text" maxlength="40" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder={t('play.guessPlaceholder')} aria-label={t('play.guessTitle')} />
+    <p class="guessNote">{t('play.guessNote')}</p>
+    <button class="btn primary cSend" id="guessSubmit" type="submit"><span>{t('play.guessSubmit')}</span></button>
+  </form>
+</div>
+<!-- Empty, hidden mount for scripts cached before the on-screen keyboard was
+     removed; an older script looks for #keyboard during boot. -->
+<div class="keyboard" id="keyboard" hidden style="display:none" aria-hidden="true"></div>
+
+<!-- AI settings sheet -->
+<div class="sheet" id="settingsSheet" hidden>
+  <div class="sheetBackdrop" data-close-settings></div>
+  <form class="sheetPanel" id="settingsForm" role="dialog" aria-modal="true" aria-labelledby="settingsTitle" novalidate>
+    <div class="sheetHead">
+      <div>
+        <h2 id="settingsTitle">{t('settings.title')}</h2>
+        <p>{t('settings.sub')}</p>
+      </div>
+      <button class="closeBtn" type="button" data-close-settings aria-label={t('settings.closeAria')} title={t('settings.closeAria')}>✕</button>
+    </div>
+
+    <div class="sheetField">
+      <label for="cfgUrl"><span>{t('settings.url')}</span> <span>https://…</span></label>
+      <input class="input" id="cfgUrl" type="url" autocomplete="off" spellcheck="false" placeholder="https://api.openai.com/v1" />
+      <p class="hintLine"><span>{t('settings.resolved')}</span> <code id="cfgResolved">—</code></p>
+    </div>
+
+    <div class="sheetField">
+      <label for="cfgKey"><span>{t('settings.key')}</span> <span>{t('settings.keyNote')}</span></label>
+      <div class="keyRow">
+        <input class="input" id="cfgKey" type="password" autocomplete="off" spellcheck="false" placeholder="sk-…" />
+        <button class="btn ghost" id="toggleKey" type="button">{t('settings.show')}</button>
+      </div>
+      <p class="hintLine">{t('settings.keyHint')}</p>
+    </div>
+
+    <div class="sheetField">
+      <label for="cfgModel"><span>{t('settings.model')}</span> <span>{t('settings.modelNote')}</span></label>
+      <div class="keyRow">
+        <input class="input" id="cfgModel" type="text" autocomplete="off" spellcheck="false" placeholder="gpt-4o-mini" />
+        <button class="btn ghost" id="fetchModels" type="button">{t('settings.list')}</button>
+      </div>
+      <div class="modelChips" id="modelChips" hidden></div>
+    </div>
+
+    <div class="sheetField">
+      <label for="cfgTemp"><span>{t('settings.temp')}</span> <span>{t('settings.tempNote')}</span></label>
+      <div class="sliderRow">
+        <input id="cfgTemp" type="range" min="0" max="1.2" step="0.05" value="0.7" />
+        <span class="sliderVal" id="cfgTempVal">0.70</span>
+      </div>
+    </div>
+
+    <div class="sheetFoot">
+      <button class="btn ghost" id="testConn" type="button">{t('settings.test')}</button>
+      <button class="btn primary" type="submit">{t('settings.save')}</button>
+      <div class="testResult" id="testResult"></div>
+    </div>
+
+    <p class="privacy" set:html={t('settings.privacyHtml')}></p>
+  </form>
+</div>
+
+<!-- contact sheet -->
+<div class="sheet" id="contactSheet" hidden>
+  <div class="sheetBackdrop" data-close-contact></div>
+  <form class="sheetPanel contactPanel" id="contactForm" role="dialog" aria-modal="true" aria-labelledby="contactTitle" novalidate>
+    <div class="sheetHead">
+      <div>
+        <h2 id="contactTitle">{t('contact.title')}</h2>
+      </div>
+      <button class="closeBtn" type="button" data-close-contact aria-label={t('settings.closeAria')} title={t('settings.closeAria')}>✕</button>
+    </div>
+    <label class="cField"><span>{t('contact.name')}</span>
+      <input class="input" id="cfName" name="name" type="text" required maxlength="100" autocomplete="name" />
+    </label>
+    <label class="cField"><span>{t('contact.email')}</span>
+      <input class="input" id="cfEmail" name="email" type="email" required maxlength="200" autocomplete="email" />
+    </label>
+    <label class="cField"><span>{t('contact.message')}</span>
+      <textarea class="input" id="cfMessage" name="message" rows="5" required minlength="10" maxlength="5000"></textarea>
+    </label>
+    <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+    <button class="btn primary cSend" id="cfSend" type="submit"><span>{t('contact.send')}</span></button>
+    <p class="cStatus" id="contactStatus" role="status" hidden></p>
+  </form>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/json" id="puzzleOverrides" set:html={puzzleOverrides}></script>
+
+<script>
+  import '../scripts/app.js';
+</script>

@@ -1,0 +1,518 @@
+{
+  "umbrella": {
+    "name": "payung",
+    "article": "sebuah",
+    "aliases": ["umbrella", "umbrellas", "parasol", "brolly", "payung hujan", "payung matahari"],
+    "category": "Sesuatu yang kamu bawa",
+    "facts": [
+      "Kanopi kain tahan air yang dibentangkan di atas rangka logam lipat pada tongkat di bagian tengah, lalu dipegang di atas kepala.",
+      "Payung ini menangkal hujan; versi untuk matahari (parasol) memberikan keteduhan.",
+      "Saat terbuka, bentuknya kubah bundar; saat tertutup, bentuknya tongkat panjang dan tipis, dan payung lipat bisa menyusut cukup kecil untuk masuk tas.",
+      "Orang-orang di Mesir kuno, Asyur, dan Tiongkok sudah membawa pelindung seperti ini ribuan tahun lalu.",
+      "Payung tersedia dalam semua warna; hitam polos adalah warna klasiknya.",
+      "Payung termasuk salah satu barang yang paling sering tertinggal di bus dan kereta api.",
+      "Membukanya di dalam ruangan dipercaya membawa sial."
+    ]
+  },
+  "penguin": {
+    "name": "penguin",
+    "article": "seekor",
+    "aliases": ["penguin", "penguins", "pinguin", "penguin kaisar", "penguin raja"],
+    "category": "Hewan",
+    "facts": [
+      "Burung laut yang tidak bisa terbang: sayapnya adalah sirip kaku yang digunakannya untuk berenang.",
+      "Hewan ini hidup di belahan bumi selatan, dari Antartika hingga Afrika Selatan, Amerika Selatan, Australia, dan Galápagos.",
+      "Hitam di bagian punggung dan putih di bagian depan; ada sekitar 18 jenis, dari yang tingginya 30 cm hingga lebih dari satu meter (penguin kaisar).",
+      "Makanannya ikan, krill, dan cumi-cumi, dan beberapa jenis menyelam hingga ratusan meter dalamnya.",
+      "Di darat ia berjalan tegak dengan langkah bergoyang, dan meluncur dengan perutnya di atas es.",
+      "Ia berkembang biak dalam koloni besar yang berisik dan berbau kotoran menyengat.",
+      "Bulunya pendek, rapat, dan tahan air, bukan berbulu halus."
+    ]
+  },
+  "pineapple": {
+    "name": "nanas",
+    "article": "sebuah",
+    "aliases": ["pineapple", "pineapples", "ananas", "pine apple", "buah nanas"],
+    "category": "Sesuatu yang dimakan",
+    "facts": [
+      "Buah tropis dengan kulit kasar, berduri, dan bermotif belah ketupat, serta mahkota daun yang kaku dan tajam.",
+      "Di dalamnya ada daging buah berwarna kuning keemasan yang manis dan berair, mengelilingi bagian tengah yang keras.",
+      "Buah ini tumbuh dari tengah tanaman rendah berduri, satu buah dalam satu waktu, dan memerlukan waktu jauh lebih dari setahun untuk matang.",
+      "Buah ini pertama kali tumbuh di Amerika Selatan; Kosta Rika dan Filipina banyak membudidayakannya saat ini.",
+      "Buah ini mengandung enzim bromelain yang memecah protein dan membuat lidah kesemutan.",
+      "Nanas yang sudah matang memiliki aroma manis di bagian pangkalnya.",
+      "Nanas dimakan segar, dijadikan jus, dipanggang dalam kue, dan (mungkin membuat sebagian orang ngeri) dijadikan topping pizza."
+    ]
+  },
+  "lighthouse": {
+    "name": "mercusuar",
+    "article": "sebuah",
+    "aliases": ["lighthouse", "lighthouses", "light house", "beacon tower", "menara api", "menara suar"],
+    "category": "Tempat",
+    "facts": [
+      "Menara tinggi di pesisir atau pulau dengan lampu kuat di bagian atas yang memandu kapal pada malam hari.",
+      "Setiap mercusuar memancarkan pola kedipan tersendiri agar pelaut tahu mercusuar mana yang sedang mereka lihat.",
+      "Lensa kaca besar di ruang lentera di bagian atas memfokuskan berkas cahaya sehingga terlihat hingga berkilo-kilometer jauhnya di laut.",
+      "Sebagian besar dicat putih, sering dengan garis merah atau hitam, agar menonjol pada siang hari; banyak juga yang dilengkapi klakson kabut.",
+      "Salah satu mercusuar kuno, Pharos di Aleksandria, termasuk Tujuh Keajaiban Dunia.",
+      "Dahulu penjaga tinggal di dalamnya; kini hampir semuanya beroperasi otomatis dengan listrik.",
+      "Banyak yang berupa menara bundar dari batu, bata, atau besi tuang, dan beberapa bisa dikunjungi."
+    ]
+  },
+  "bicycle": {
+    "name": "sepeda",
+    "article": "sebuah",
+    "aliases": ["bicycle", "bicycles", "bike", "bikes", "cycle", "push bike", "bycicle", "sepeda angin"],
+    "category": "Penemuan",
+    "facts": [
+      "Mesin beroda dua yang dikendarai dengan mengayuh pedal; rantai memutar roda belakang.",
+      "Sepeda pertama, dibuat di Jerman pada 1817, tidak memiliki pedal: pengendaranya menolak tanah dengan kaki untuk melaju.",
+      "Sepeda memiliki stang untuk kemudi, rem, dan tempat duduk yang disebut sadel.",
+      "Rangkanya biasanya logam (baja atau aluminium), kadang serat karbon, dan tersedia dalam semua warna.",
+      "Orang mengendarainya untuk bepergian, bersenang-senang, berolahraga, dan balapan; sebagian dilengkapi lonceng dan lampu.",
+      "Setiap tahun lebih banyak sepeda yang diproduksi daripada mobil; sebagian kini bermotor listrik."
+    ]
+  },
+  "octopus": {
+    "name": "gurita",
+    "article": "seekor",
+    "aliases": ["octopus", "octopuses", "octopi", "octopodes", "gurita"],
+    "category": "Hewan",
+    "facts": [
+      "Hewan laut bertubuh lunak dengan delapan lengan yang dilapisi pengisap, dan sama sekali tidak memiliki tulang.",
+      "Gurita memiliki tiga jantung dan darah berwarna biru.",
+      "Ia bisa mengubah warna dan tekstur kulit dalam sekejap untuk bersembunyi, dan menyemburkan tinta gelap untuk melarikan diri.",
+      "Ia sangat cerdas: membuka toples, memecahkan teka-teki, dan membawa cangkang untuk tempat bersembunyi.",
+      "Ia memiliki paruh keras dan tajam serta memakan kepiting, kerang, dan ikan.",
+      "Ia bisa menyelinap melalui celah apa pun yang lebih besar dari paruhnya; jenis terbesarnya memiliki bentang lebih dari empat meter.",
+      "Gurita dimakan di banyak tempat, dari Mediterania hingga Jepang dan Korea."
+    ]
+  },
+  "candle": {
+    "name": "lilin",
+    "article": "sebuah",
+    "aliases": ["candle", "candles", "tealight", "tea light", "lilin aroma"],
+    "category": "Sesuatu di rumah",
+    "facts": [
+      "Batang atau balok lilin dengan sumbu benang di bagian tengah; saat dinyalakan, nyala api melelehkan dan membakar lilinnya.",
+      "Ia memberi cahaya dan sedikit panas, serta telah menerangi rumah selama ribuan tahun sebelum ada lampu listrik.",
+      "Lilin dibuat dari parafin, lilin lebah, kedelai, atau lilin lainnya, tersedia dalam semua warna, dan banyak yang beraroma.",
+      "Bentuknya bermacam-macam: lilin panjang ramping, lilin pilar tebal, lilin teh kecil, dan lilin dalam stoples kaca.",
+      "Orang meniupnya di atas kue ulang tahun dan menyalakannya untuk perayaan, makan malam, serta saat mati listrik.",
+      "Nyala apinya bisa membakar kulitmu, jadi jangan pernah ditinggalkan tanpa pengawasan."
+    ]
+  },
+  "volcano": {
+    "name": "gunung berapi",
+    "article": "sebuah",
+    "aliases": ["volcano", "volcanoes", "volcanos", "volcanic mountain", "gunung api"],
+    "category": "Tempat",
+    "facts": [
+      "Celah di kerak bumi tempat batuan cair (magma), abu, dan gas menyembur atau merembes keluar.",
+      "Sering berupa gunung berbentuk kerucut yang terbentuk dari lapisan lava dan abu yang telah mendingin.",
+      "Gunung berapi bisa berstatus aktif, dorman (tertidur), atau mati.",
+      "Lava bisa lebih panas dari 1.000°C dan berpijar oranye serta merah; gasnya berbau seperti telur busuk.",
+      "Banyak yang berada di sekitar \"Cincin Api\" Pasifik; sebagian berada di dasar laut, dan pulau-pulau seperti Hawaii serta Islandia terbentuk oleh gunung berapi.",
+      "Letusan bisa mematikan, tetapi tanah vulkanik sangat subur.",
+      "Obsidian, kaca alami hitam berkilau, terbentuk ketika lava mendingin sangat cepat."
+    ]
+  },
+  "popcorn": {
+    "name": "popcorn",
+    "article": "",
+    "aliases": ["popcorn", "popcorns", "pop corn", "popped corn", "berondong jagung"],
+    "category": "Sesuatu yang dimakan",
+    "facts": [
+      "Camilan yang dibuat dari biji jagung jenis khusus yang mengembang dan meletup saat dipanaskan.",
+      "Setiap biji mengandung setetes air; panas mengubahnya menjadi uap hingga kulit kerasnya pecah dengan bunyi pop.",
+      "Biji itu membalik keluar menjadi gumpalan putih yang ringan dan renyah.",
+      "Popcorn dimakan dengan garam, mentega, atau manis dengan karamel atau gula, dan menebarkan aroma kuat saat meletup.",
+      "Popcorn adalah camilan klasik di bioskop.",
+      "Orang-orang di Amerika telah meletupkan jagung ribuan tahun lalu.",
+      "Biji yang tidak pernah meletup kadang disebut \"old maids\" (perawan tua)."
+    ]
+  },
+  "telescope": {
+    "name": "teleskop",
+    "article": "sebuah",
+    "aliases": ["telescope", "telescopes", "spyglass", "spy glass", "teropong", "teropong bintang"],
+    "category": "Penemuan",
+    "facts": [
+      "Alat yang membuat benda jauh tampak lebih besar dan lebih dekat, dengan menggunakan lensa atau cermin melengkung.",
+      "Teleskop pertama dibuat di Belanda pada 1608; Galileo mengarahkan satu teleskop ke langit pada 1609 dan melihat bulan-bulan yang mengelilingi Jupiter.",
+      "Biasanya berupa tabung panjang di atas penyangga atau tripod, dan kamu melihat melalui lensa mata di salah satu ujungnya.",
+      "Teleskop raksasa berada di observatorium berkubah di puncak gunung, dan sebagian diluncurkan ke luar angkasa.",
+      "Orang memakainya untuk mengamati bintang pada malam hari, astronomi, serta mengamati burung atau kapal; teleskop kecil yang dipegang dengan tangan disebut teropong.",
+      "Melihat Matahari melalui teleskop bisa membuatmu buta."
+    ]
+  },
+  "cactus": {
+    "name": "kaktus",
+    "article": "sebuah",
+    "aliases": ["cactus", "cacti", "cactuses", "saguaro", "prickly pear", "kaktus saguaro"],
+    "category": "Makhluk hidup",
+    "facts": [
+      "Tanaman berduri dari daerah kering, terutama di Amerika, yang menyimpan air di batang hijau tebal berlapis lilin.",
+      "Durinya adalah daun yang berubah karena evolusi: duri melindunginya dari hewan dan memberinya keteduhan dari sinar matahari.",
+      "Beberapa jenisnya kecil dan bulat seperti bola; saguaro tumbuh menjadi tiang tinggi berlengan yang tingginya lebih dari 12 meter.",
+      "Banyak yang berbunga cerah, dan beberapa menghasilkan buah manis.",
+      "Beberapa jenis dimakan, seperti buah pir berduri (prickly pear) dan daun nopal.",
+      "Kaktus populer sebagai tanaman hias dalam rumah karena hanya butuh sedikit air, dan toko-toko tanaman menjualnya.",
+      "Durinya bisa menusuk dan melukaimu."
+    ]
+  },
+  "piano": {
+    "name": "piano",
+    "article": "sebuah",
+    "aliases": ["piano", "pianos", "pianoforte", "grand piano", "upright piano", "piano akustik"],
+    "category": "Sesuatu yang kamu mainkan",
+    "facts": [
+      "Alat musik besar dengan papan tuts berisi 88 tuts hitam dan putih.",
+      "Menekan tuts membuat palu berlapis kain felt memukul senar baja yang kencang di dalamnya.",
+      "Piano ditemukan di Italia sekitar tahun 1700; nama lengkapnya, pianoforte, berarti \"lembut-keras\".",
+      "Bentuknya bisa piano tegak yang tinggi bersandar di dinding atau grand piano panjang berkaki tiga dengan tutup yang bisa diangkat.",
+      "Bodinya kayu, sering hitam mengilap, membungkus rangka besi yang berat, sehingga piano sangat berat; banyak yang berdiri di atas roda-roda kecil.",
+      "Pedal di bagian bawah mengubah suara not; ada juga versi digital elektrik."
+    ]
+  },
+  "honeybee": {
+    "name": "lebah madu",
+    "article": "seekor",
+    "aliases": ["honeybee", "honey bee", "honeybees", "honey bees", "bee", "bees", "lebah", "lebah pekerja"],
+    "category": "Hewan",
+    "facts": [
+      "Serangga terbang kecil yang hidup dalam koloni besar dengan satu ratu, ribuan lebah pekerja, dan beberapa lebah jantan.",
+      "Ia mengumpulkan nektar dan serbuk sari dari bunga, sekaligus menyerbuki tanaman pertanian.",
+      "Ia menghasilkan madu dan lilin lebah, serta membangun sarang dari sel-sel lilin bersisi enam.",
+      "Tubuhnya belang kuning keemasan dan hitam, serta berbulu halus dengan rambut-rambut mungil.",
+      "Seekor lebah pekerja bisa menyengat sekali lalu mati; ia melakukan \"tarian goyang\" untuk memberi tahu lebah lain letak bunga.",
+      "Ia berdengung karena sayapnya mengepak sekitar 200 kali per detik; peternak lebah memelihara koloni di sarang kayu."
+    ]
+  },
+  "snowman": {
+    "name": "manusia salju",
+    "article": "sebuah",
+    "aliases": ["snowman", "snowmen", "snow man", "snowwoman", "snow woman", "snowperson", "snow person", "boneka salju"],
+    "category": "Sesuatu yang dibuat orang",
+    "facts": [
+      "Sosok yang dibuat dari dua atau tiga bola besar salju padat yang ditumpuk satu di atas yang lain.",
+      "Biasanya diberi wortel untuk hidung, batu bara atau batu kerikil untuk mata dan kancing, ranting untuk lengan, serta sering kali topi dan syal.",
+      "Orang membuatnya untuk bersenang-senang pada hari bersalju, dan ia mencair saat cuaca menghangat.",
+      "Salju paling mudah dipadatkan ketika agak basah, mendekati titik beku.",
+      "Orang sudah membuat manusia salju setidaknya sejak Abad Pertengahan.",
+      "Bentuknya putih, bulat, dan biasanya kira-kira setinggi anak-anak atau orang dewasa bertubuh kecil."
+    ]
+  },
+  "toothbrush": {
+    "name": "sikat gigi",
+    "article": "sebuah",
+    "aliases": ["toothbrush", "toothbrushes", "tooth brush", "electric toothbrush", "sikat gigi elektrik"],
+    "category": "Sesuatu di rumah",
+    "facts": [
+      "Sikat kecil bergagang panjang untuk membersihkan gigi, digunakan bersama pasta gigi, biasanya dua kali sehari.",
+      "Gagangnya biasanya plastik, kadang bambu, dan tersedia dalam semua warna; bulunya biasanya nilon.",
+      "Sikat gigi berbulu sudah dibuat di Tiongkok pada akhir tahun 1400-an; sebelumnya orang mengunyah ranting.",
+      "Sikat gigi elektrik berdengung dan memutar atau menggetarkan bulunya.",
+      "Dokter gigi menyarankan untuk menggantinya kira-kira setiap tiga bulan.",
+      "Sikat gigi disimpan di kamar mandi, sering berdiri di dalam gelas di dekat wastafel."
+    ]
+  },
+  "library": {
+    "name": "perpustakaan",
+    "article": "sebuah",
+    "aliases": ["library", "libraries", "public library", "perpustakaan umum", "ruang baca"],
+    "category": "Tempat",
+    "facts": [
+      "Gedung atau ruangan penuh buku dan media lain yang bisa dibaca di tempat atau dipinjam secara gratis.",
+      "Buku-buku tersusun di rak berdasarkan subjek atau pengarang, dan pustakawan membantu kamu menemukan yang dicari.",
+      "Biasanya kamu perlu kartu perpustakaan untuk meminjam, dan harus mengembalikan barang sebelum tanggal jatuh tempo.",
+      "Perpustakaan dikenal karena suasananya yang tenang, dan buku-buku tua memberinya aroma khas.",
+      "Perpustakaan Aleksandria kuno adalah salah satu yang paling terkenal.",
+      "Banyak juga yang meminjamkan film dan permainan, menyediakan komputer, serta mengadakan kelompok baca dan berbagai acara."
+    ]
+  },
+  "mushroom": {
+    "name": "jamur",
+    "article": "sebuah",
+    "aliases": ["mushroom", "mushrooms", "toadstool", "toadstools", "cendawan", "jamur payung"],
+    "category": "Sesuatu di alam",
+    "facts": [
+      "Tubuh buah dari suatu jamur. Jamur bukan tumbuhan maupun hewan, melainkan kingdom tersendiri.",
+      "Biasanya ia memiliki tangkai dan tudung berbentuk payung, dengan insang atau pori-pori di bagian bawah yang melepaskan spora.",
+      "Ia tumbuh di tempat lembap dan teduh: lantai hutan, kayu busuk, dan halaman rumput setelah hujan.",
+      "Banyak jenisnya dimakan, seperti jamur kancing, shiitake, dan portobello, dan dimasak seperti sayur; beberapa jamur liar sangat beracun dan mematikan.",
+      "Sebagian besar jamur berupa jaring benang tersembunyi di bawah tanah; yang biasa kita lihat hanya bagian yang muncul ke permukaan.",
+      "Sebagian besar berwarna putih, cokelat, atau kecokelatan; beberapa berwarna merah cerah dengan bintik-bintik putih.",
+      "Teksturnya lunak dan berbau seperti tanah."
+    ]
+  },
+  "hot-air-balloon": {
+    "name": "balon udara panas",
+    "article": "sebuah",
+    "aliases": ["hot air balloon", "hot air balloons", "hot-air balloon", "air balloon", "balloon", "balon udara"],
+    "category": "Penemuan",
+    "facts": [
+      "Kantong kain raksasa, yang disebut envelope, dengan keranjang tergantung di bawahnya, diterbangkan dengan memanaskan udara di dalamnya memakai pembakar gas.",
+      "Udara panas lebih ringan daripada udara dingin di sekitarnya, sehingga balon naik.",
+      "Pilot hanya bisa membuatnya naik atau turun; angin yang menentukan ke mana balon melaju.",
+      "Penerbangan pertama yang membawa penumpang terjadi di Paris pada 1783.",
+      "Keranjangnya biasanya anyaman rotan; kantongnya dari nilon cerah, sering berwarna-warni, dan lebih tinggi dari sebuah rumah.",
+      "Pembakarnya mengaum dan berpijar; orang menaikinya saat matahari terbit untuk menikmati pemandangan, dan di festival-festival."
+    ]
+  },
+  "giraffe": {
+    "name": "jerapah",
+    "article": "seekor",
+    "aliases": ["giraffe", "giraffes", "girafe", "jerapah"],
+    "category": "Hewan",
+    "facts": [
+      "Hewan tertinggi yang masih hidup, tingginya bisa mencapai sekitar 5,5 meter, dengan leher dan kaki yang sangat panjang.",
+      "Ia hidup di sabana berumput di Afrika.",
+      "Bulunya memiliki bercak cokelat oranye yang dipisahkan oleh garis-garis pucat, dan setiap pola berbeda.",
+      "Ia memakan daun dari pohon-pohon tinggi, terutama akasia, dengan lidahnya yang panjang dan gelap.",
+      "Lehernya memiliki tujuh tulang, sama banyaknya dengan tulang lehermu.",
+      "Ia sebagian besar diam, tetapi bisa mendengung dan mendengus; ia berlari cepat dan menendang cukup keras untuk mengusir singa.",
+      "Di kepalanya ada dua tonjolan pendek berbulu menyerupai tanduk yang disebut osikon."
+    ]
+  },
+  "pizza": {
+    "name": "pizza",
+    "article": "sebuah",
+    "aliases": ["pizza", "pizzas", "pizza pie", "piza"],
+    "category": "Sesuatu yang dimakan",
+    "facts": [
+      "Roti pipih bundar yang diolesi saus tomat dan keju, biasanya mozzarella, lalu dipanggang dalam oven yang sangat panas.",
+      "Pizza seperti yang kita kenal terbentuk di Napoli, Italia, pada tahun 1700-an dan 1800-an.",
+      "Toppingnya tak terbatas ragamnya: kemangi, pepperoni, jamur, zaitun, dan paprika.",
+      "Pizza dipotong menjadi irisan segitiga dan sering diantar dalam keadaan panas di dalam kotak kardus persegi.",
+      "Oven berbahan bakar kayu bisa memanggangnya dalam sekitar 90 detik.",
+      "Aromanya lezat dan pizza adalah salah satu makanan paling populer di dunia."
+    ]
+  },
+  "compass": {
+    "name": "kompas",
+    "article": "sebuah",
+    "aliases": ["compass", "compasses", "magnetic compass", "kompas magnetik"],
+    "category": "Penemuan",
+    "facts": [
+      "Alat kecil dengan jarum bermagnet yang berputar sendiri untuk menunjuk ke utara.",
+      "Kompas bekerja karena Bumi sendiri adalah magnet raksasa.",
+      "Biasanya berupa wadah bundar dengan piringan bertanda N, E, S, dan W (utara, timur, selatan, barat), di bawah kaca atau plastik bening.",
+      "Kompas ditemukan di Tiongkok, dan para pelaut sudah menggunakannya untuk menentukan arah sekitar 900 tahun lalu.",
+      "Pendaki dan pelaut memakainya bersama peta; ponsel pun memiliki kompas digital bawaan.",
+      "Magnet yang didekatkan akan menipu jarum kompas."
+    ]
+  },
+  "rainbow": {
+    "name": "pelangi",
+    "article": "sebuah",
+    "aliases": ["rainbow", "rainbows", "rain bow", "bianglala", "pelangi"],
+    "category": "Sesuatu di alam",
+    "facts": [
+      "Busur warna melintasi langit: merah, oranye, kuning, hijau, biru, nila, dan ungu.",
+      "Pelangi muncul saat cahaya matahari menembus tetes air hujan, yang membelokkan dan memecah cahaya menjadi warna-warnanya.",
+      "Kamu melihatnya saat Matahari berada di belakangmu dan hujan di depanmu, sering kali tepat setelah hujan reda.",
+      "Bentuknya sebenarnya lingkaran penuh; dari permukaan tanah, cakrawala menutupi bagian bawahnya.",
+      "Kadang-kadang pelangi kedua yang lebih redup muncul di atasnya dengan urutan warna terbalik.",
+      "Pelangi terbuat dari cahaya, bukan benda yang bisa disentuh, dan ia bergerak saat kamu bergerak, jadi kamu tidak akan pernah bisa mencapainya."
+    ]
+  },
+  "scissors": {
+    "name": "gunting",
+    "article": "sepasang",
+    "aliases": ["scissors", "scissor", "pair of scissors", "gunting kertas", "gunting"],
+    "category": "Alat",
+    "facts": [
+      "Alat pemotong dengan dua bilah logam yang disatukan oleh poros; kamu membuka dan menutupnya melalui lubang untuk jari dan ibu jari.",
+      "Gunting memotong kertas, kain, rambut, dan tali dengan bunyi khas guntingan.",
+      "Bangsa Mesir kuno menggunakan gunting berpegas lebih dari 3.000 tahun lalu; bangsa Romawi memakai gunting berporos seperti yang ada sekarang.",
+      "Gagangnya sering kali plastik berwarna; gunting anak-anak memiliki ujung yang membulat.",
+      "Gunting untuk orang kidal memiliki posisi bilah yang ditukar.",
+      "Bilahnya tajam, jadi kamu tidak boleh berlari sambil membawanya."
+    ]
+  },
+  "owl": {
+    "name": "burung hantu",
+    "article": "seekor",
+    "aliases": ["owl", "owls", "barn owl", "snowy owl", "tawny owl", "burung hantu salju"],
+    "category": "Hewan",
+    "facts": [
+      "Burung pemangsa yang sebagian besar berburu pada malam hari.",
+      "Ia memiliki mata besar menghadap ke depan pada wajah pipih bundar, paruh melengkung, dan cakar tajam.",
+      "Ia bisa memutar kepalanya sekitar tiga perempat putaran.",
+      "Bulu-bulunya yang lembut dan bertepi berjumbai membuatnya bisa terbang hampir tanpa suara.",
+      "Ia memakan tikus, tikus ladang, serangga, dan ikan, menelan mangsanya bulat-bulat, lalu memuntahkan gumpalan bulu dan tulang.",
+      "Ia bersuara \"hu-hu\" atau memekik; ada sekitar 250 jenis, tersebar di semua benua kecuali Antartika.",
+      "Bulunya berwarna cokelat, abu-abu, atau putih pada burung hantu salju di Arktik."
+    ]
+  },
+  "refrigerator": {
+    "name": "kulkas",
+    "article": "sebuah",
+    "aliases": ["refrigerator", "refrigerators", "fridge", "fridges", "fridge freezer", "icebox", "lemari es", "peti es"],
+    "category": "Penemuan",
+    "facts": [
+      "Peralatan dapur besar yang menjaga makanan tetap dingin, sekitar 4°C, agar lebih tahan lama.",
+      "Alat ini memompa zat pendingin yang menyerap panas di dalam dan melepaskannya di bagian belakang.",
+      "Biasanya ada bagian pembeku dengan suhu di bawah -18°C.",
+      "Lampu menyala saat kamu membuka pintunya, dan kulkas berdengung pelan selama beroperasi.",
+      "Kulkas listrik rumahan menjadi umum pada tahun 1920-an dan 1930-an; sebelumnya, peti es digunakan untuk menyimpan balok-balok es.",
+      "Biasanya berwarna putih atau baja tahan karat, tingginya kira-kira setinggi orang, dan orang menempelkan magnet serta catatan di pintunya."
+    ]
+  },
+  "carrot": {
+    "name": "wortel",
+    "article": "sebuah",
+    "aliases": ["carrot", "carrots", "wortel"],
+    "category": "Sesuatu yang dimakan",
+    "facts": [
+      "Sayuran umbi: panjang, meruncing, dan biasanya oranye, dengan daun hijau menyerupai bulu di bagian atas.",
+      "Wortel tumbuh di bawah tanah dan dicabut saat panen.",
+      "Saat mentah teksturnya renyah dan sedikit manis, makin manis lagi setelah dimasak.",
+      "Wortel kaya beta-karoten, yang diubah tubuh menjadi vitamin A.",
+      "Wortel pertama berwarna ungu atau kuning; wortel oranye menjadi umum pada tahun 1600-an.",
+      "Kelinci dan kuda menyukainya, dan wortel sering dijadikan hidung manusia salju."
+    ]
+  },
+  "desert": {
+    "name": "gurun",
+    "article": "sebuah",
+    "aliases": ["desert", "deserts", "padang pasir", "gurun"],
+    "category": "Tempat",
+    "facts": [
+      "Tempat yang sangat sedikit mendapat hujan atau salju: kurang dari sekitar 250 mm per tahun.",
+      "Orang membayangkan bukit-bukit pasir, tetapi sebagian besar gurun berupa batuan dan kerikil.",
+      "Banyak gurun sangat terik pada siang hari dan dingin pada malam hari, dan beberapa dingin sepanjang tahun: Antartika adalah gurun terluas di dunia, sedangkan Sahara adalah gurun panas terluas.",
+      "Tumbuhan seperti kaktus dan hewan seperti unta hidup di sana dengan sangat sedikit air.",
+      "Oasis adalah tempat di gurun yang airnya mencapai permukaan.",
+      "Panasnya dan minimnya air bisa berbahaya bagi para pelancong."
+    ]
+  },
+  "kite": {
+    "name": "layang-layang",
+    "article": "sebuah",
+    "aliases": ["kite", "kites", "layang-layang", "layangan"],
+    "category": "Sesuatu yang kamu mainkan",
+    "facts": [
+      "Rangka ringan yang dilapisi kertas, kain, atau plastik, diterbangkan di udara dengan bantuan angin menggunakan benang panjang.",
+      "Bentuknya sering seperti belah ketupat, dengan ekor panjang yang menjaganya tetap stabil.",
+      "Layang-layang ditemukan di Tiongkok lebih dari 2.000 tahun lalu; rangkanya dibuat dari bambu atau kayu.",
+      "Orang menerbangkannya untuk bersenang-senang pada hari berangin di pantai, taman, dan puncak bukit, dan banyak negara menggelar festival layang-layang.",
+      "Tersedia dalam semua warna; yang besar bisa dikemudikan dengan dua benang untuk melakukan atraksi, dan mereka mengepak serta berdengung tertiup angin.",
+      "Layang-layang jangan pernah diterbangkan di dekat kabel listrik."
+    ]
+  },
+  "snail": {
+    "name": "siput",
+    "article": "seekor",
+    "aliases": ["snail", "snails", "garden snail", "sea snail", "escargot", "keong"],
+    "category": "Hewan",
+    "facts": [
+      "Hewan kecil bertubuh lunak, sejenis moluska, dengan cangkang spiral yang tergulung di punggungnya.",
+      "Ia meluncur perlahan dengan satu kaki berotot, meninggalkan jejak lendir.",
+      "Ia memiliki dua pasang tentakel, dengan mata di ujung pasangan yang lebih panjang.",
+      "Siput kebun memakan tumbuhan dan keluar pada malam hari serta setelah hujan; saat kering, mereka menutup diri di dalam cangkang.",
+      "Mereka hidup di darat, di kolam, dan di laut; beberapa siput laut, seperti siput kerucut, berburu ikan dengan racun.",
+      "Sebagian orang memeliharanya sebagai hewan peliharaan, dan di Prancis siput dimakan sebagai escargot."
+    ]
+  },
+  "cheese": {
+    "name": "keju",
+    "article": "",
+    "aliases": ["cheese", "cheeses", "keju"],
+    "category": "Sesuatu yang dimakan",
+    "facts": [
+      "Makanan yang dibuat dari susu (sapi, kambing, domba, atau kerbau) yang digumpalkan, ditiriskan, dan sering diperam.",
+      "Ada ribuan jenisnya: cheddar yang keras, brie yang lembut, keju biru dengan urat kapang, dan keju Swiss berlubang.",
+      "Keju sering dibuat dalam bentuk roda bundar besar, lalu dipotong menjadi potongan segitiga atau balok.",
+      "Biasanya berwarna kuning pucat atau putih, dan beberapa jenisnya berbau sangat menyengat.",
+      "Orang sudah membuat keju lebih dari 7.000 tahun.",
+      "Sebagian besar kulkas menyimpannya, dan keju biasa ditambahkan ke roti lapis, pasta, dan pizza."
+    ]
+  },
+  "mirror": {
+    "name": "cermin",
+    "article": "sebuah",
+    "aliases": ["mirror", "mirrors", "looking glass", "cermin"],
+    "category": "Sesuatu di rumah",
+    "facts": [
+      "Lembaran kaca dengan lapisan logam berkilau di bagian belakang yang memantulkan cahaya, sehingga kamu bisa melihat dirimu sendiri.",
+      "Cermin menampilkan segalanya terbalik, kiri menjadi kanan.",
+      "Cermin digantung di kamar mandi, kamar tidur, dan lorong, dan mobil pun memilikinya; ukurannya bervariasi dari seukuran saku hingga sepanjang badan.",
+      "Dahulu kala orang menggunakan batu atau perunggu yang dipoles; cermin kaca baru muncul jauh kemudian.",
+      "Memecahkan cermin dipercaya membawa sial selama tujuh tahun, dan pecahannya tajam.",
+      "Cermin melengkung digunakan di dalam teleskop, periskop, dan kamera."
+    ]
+  },
+  "iceberg": {
+    "name": "gunung es",
+    "article": "sebuah",
+    "aliases": ["iceberg", "icebergs", "ice berg", "gunung es"],
+    "category": "Sesuatu di alam",
+    "facts": [
+      "Bongkahan es air tawar raksasa yang terlepas dari gletser atau lapisan es dan mengapung di laut.",
+      "Sekitar sembilan persepuluhnya tersembunyi di bawah air: itulah asal ungkapan \"puncak gunung es\".",
+      "Gunung es hanyut mengikuti arus laut di perairan dingin sekitar Arktik dan Antartika.",
+      "Warnanya putih atau biru; es yang paling tua dan paling padat tampak biru tua, dan tepinya bisa bergerigi tajam.",
+      "Beberapa berukuran sebesar kota; saat mencair, gunung es berbunyi retak, mengerang, dan berdesis sambil melepaskan udara purba yang terperangkap.",
+      "Gunung es berbahaya bagi kapal: satu gunung es menenggelamkan Titanic pada 1912."
+    ]
+  },
+  "camera": {
+    "name": "kamera",
+    "article": "sebuah",
+    "aliases": ["camera", "cameras", "digital camera", "photo camera", "kamera digital"],
+    "category": "Penemuan",
+    "facts": [
+      "Alat yang mengambil foto dengan membiarkan cahaya melewati lensa kaca menuju film atau sensor digital.",
+      "Foto tertua yang masih ada diambil di Prancis pada tahun 1820-an.",
+      "Rana kamera berklik terbuka dalam sepersekian detik, dan banyak kamera memiliki lampu kilat.",
+      "Biasanya berwarna hitam, dari ukuran saku hingga kamera profesional besar dengan lensa yang bisa dilepas pasang.",
+      "Sebagian besar ponsel kini memiliki beberapa kamera bawaan, dan sebagian besar kamera menggunakan baterai.",
+      "Orang memakainya untuk mengabadikan liburan, berita, seni, dan momen keluarga."
+    ]
+  },
+  "frog": {
+    "name": "katak",
+    "article": "seekor",
+    "aliases": ["frog", "frogs", "tree frog", "bullfrog", "katak pohon", "katak lembu"],
+    "category": "Hewan",
+    "facts": [
+      "Amfibi kecil dengan kulit halus dan lembap, kaki belakang panjang untuk melompat, serta kaki berselaput untuk berenang.",
+      "Katak menetas dari telur di air sebagai kecebong berekor, lalu menumbuhkan kaki.",
+      "Ia menangkap serangga dan hewan kecil lain dengan lidahnya yang panjang dan lengket.",
+      "Ia bersuara \"kung-kung\", terutama pada malam hari dan musim kawin.",
+      "Biasanya berwarna hijau atau cokelat; beberapa katak tropis berwarna cerah beracun jika disentuh.",
+      "Katak sebagian bernapas melalui kulitnya, hidup di setiap benua kecuali Antartika, dan sebagian orang memeliharanya sebagai hewan peliharaan.",
+      "Kaki katak dimakan di beberapa negara, seperti Prancis."
+    ]
+  },
+  "pillow": {
+    "name": "bantal",
+    "article": "sebuah",
+    "aliases": ["pillow", "pillows", "bantal", "bantal tidur"],
+    "category": "Sesuatu di rumah",
+    "facts": [
+      "Kantong kain lembut yang diisi bulu, bulu halus, busa, atau serat, untuk tempat meletakkan kepala saat tidur.",
+      "Biasanya berbentuk persegi panjang dan dimasukkan ke sarung bantal yang bisa dilepas dengan warna apa pun.",
+      "Kamu menjumpainya di tempat tidur setiap malam, dan bantal yang lebih kecil di sofa.",
+      "Bangsa Mesir kuno dan Mesopotamia menggunakan bantal keras yang diukir dari batu atau kayu.",
+      "Orang saling memukul dengan bantal dalam perang bantal untuk bersenang-senang."
+    ]
+  },
+  "moon": {
+    "name": "bulan",
+    "article": "",
+    "aliases": ["moon", "moons", "full moon", "luna", "bulan purnama"],
+    "category": "Sesuatu di alam",
+    "facts": [
+      "Satu-satunya satelit alami Bumi, berjarak sekitar 384.000 km, dan mengelilingi Bumi sekitar sekali sebulan.",
+      "Permukaannya berbatu dan berwarna abu-abu keputihan, dipenuhi kawah dan dataran berdebu yang gelap.",
+      "Bulan tidak menghasilkan cahaya sendiri: ia bersinar karena memantulkan cahaya matahari, melalui fase dari bulan baru hingga bulan purnama.",
+      "Tarikan gravitasinya menyebabkan pasang surut air laut.",
+      "Dua belas astronot berjalan di permukaannya antara tahun 1969 dan 1972.",
+      "Sisi yang sama selalu menghadap Bumi; di bawah sinar matahari permukaannya sangat panas, sedangkan di bagian yang gelap suhunya jauh di bawah titik beku.",
+      "Lebar Bulan sekitar seperempat lebar Bumi."
+    ]
+  }
+}

@@ -1,0 +1,724 @@
+{
+  "umbrella": {
+    "name": "parapluie",
+    "article": "un",
+    "aliases": [
+      "parapluies",
+      "umbrella",
+      "umbrellas",
+      "ombrelle",
+      "parasol"
+    ],
+    "category": "Quelque chose que l'on porte",
+    "facts": [
+      "Une coupole de tissu imperméable tendue sur des baleines métalliques pliantes autour d'un manche central, que l'on tient au-dessus de sa tête.",
+      "Il protège de la pluie ; sa version pour le soleil (le parasol) donne de l'ombre.",
+      "Ouvert, c'est un dôme rond ; fermé, ce n'est plus qu'un long bâton fin, et les modèles pliants deviennent assez petits pour tenir dans un sac.",
+      "Les habitants de l'Égypte antique, de l'Assyrie et de la Chine utilisaient déjà des ombrelles de ce genre il y a des milliers d'années.",
+      "Il existe de toutes les couleurs ; le noir uni est un classique.",
+      "C'est l'un des objets que l'on oublie le plus souvent dans les bus et les trains.",
+      "Ouvrir un parapluie à l'intérieur porterait malheur."
+    ]
+  },
+  "penguin": {
+    "name": "pingouin",
+    "article": "un",
+    "aliases": [
+      "pingouins",
+      "manchot",
+      "manchots",
+      "penguin",
+      "penguins"
+    ],
+    "category": "Un animal",
+    "facts": [
+      "Un oiseau marin incapable de voler : ses ailes sont des nageoires rigides dont il se sert pour nager.",
+      "Il vit dans l'hémisphère sud, de l'Antarctique à l'Afrique du Sud, en passant par l'Amérique du Sud, l'Australie et les Galápagos.",
+      "Noir sur le dos et blanc sur le devant ; il en existe environ 18 espèces, mesurant de 30 cm à plus d'un mètre (le manchot empereur).",
+      "Il mange des poissons, du krill et des calmars, et certaines espèces plongent à plusieurs centaines de mètres de profondeur.",
+      "Sur terre, il marche debout en se dandinant et glisse sur le ventre sur la glace.",
+      "Il se reproduit en immenses colonies bruyantes qui sentent fort les fientes.",
+      "Ses plumes sont courtes, denses et imperméables, pas duveteuses."
+    ]
+  },
+  "pineapple": {
+    "name": "ananas",
+    "article": "un",
+    "aliases": [
+      "ananas",
+      "pineapple",
+      "pineapples",
+      "fruit ananas"
+    ],
+    "category": "Quelque chose que l'on mange",
+    "facts": [
+      "Un fruit tropical à la peau dure et épineuse, marquée de losanges, et couronné de feuilles rigides et pointues.",
+      "À l'intérieur, une chair sucrée et juteuse, jaune doré, entoure un cœur dur.",
+      "Il pousse au centre d'une plante basse et épineuse, un seul fruit à la fois, et met plus d'un an à mûrir.",
+      "Il est apparu en Amérique du Sud ; le Costa Rica et les Philippines en produisent beaucoup aujourd'hui.",
+      "Il contient une enzyme, la bromélaïne, qui décompose les protéines et picote la langue.",
+      "Un ananas mûr dégage une odeur sucrée à sa base.",
+      "On le mange frais, en jus, cuit dans des gâteaux et (à la grande horreur de certains) sur la pizza."
+    ]
+  },
+  "lighthouse": {
+    "name": "phare",
+    "article": "un",
+    "aliases": [
+      "phares",
+      "lighthouse",
+      "lighthouses",
+      "phare maritime",
+      "tour phare"
+    ],
+    "category": "Un lieu",
+    "facts": [
+      "Une haute tour sur une côte ou une île, avec en haut une puissante lampe qui guide les navires la nuit.",
+      "Chacun émet son propre rythme de flashs pour que les marins sachent lequel ils regardent.",
+      "Une grande lentille de verre dans la lanterne, au sommet, concentre le faisceau pour qu'il soit visible à des kilomètres en mer.",
+      "La plupart sont peints en blanc, souvent avec des bandes rouges ou noires, pour être bien visibles le jour ; beaucoup ont aussi une corne de brume.",
+      "L'un des plus anciens, le phare d'Alexandrie, était l'une des Sept Merveilles du monde.",
+      "Autrefois, des gardiens y vivaient ; presque tous fonctionnent aujourd'hui automatiquement à l'électricité.",
+      "Beaucoup sont des tours rondes en pierre, en brique ou en fonte, et certains se visitent."
+    ]
+  },
+  "bicycle": {
+    "name": "vélo",
+    "article": "un",
+    "aliases": [
+      "vélos",
+      "bicycle",
+      "bicycles",
+      "bike",
+      "bikes",
+      "bicyclette",
+      "bicyclettes"
+    ],
+    "category": "Une invention",
+    "facts": [
+      "Une machine à deux roues que l'on conduit en appuyant sur des pédales ; une chaîne entraîne la roue arrière.",
+      "Le premier, fabriqué en Allemagne en 1817, n'avait pas de pédales : les cyclistes avançaient en poussant avec leurs pieds.",
+      "Il possède un guidon pour diriger, des freins et une selle.",
+      "Son cadre est généralement en métal (acier ou aluminium), parfois en fibre de carbone, et il existe de toutes les couleurs.",
+      "On en fait pour se déplacer, pour le plaisir, pour faire de l'exercice et en course ; certains ont une sonnette et des lumières.",
+      "Chaque année, il se fabrique plus de vélos que de voitures ; certains ont maintenant un moteur électrique."
+    ]
+  },
+  "octopus": {
+    "name": "pieuvre",
+    "article": "une",
+    "aliases": [
+      "pieuvres",
+      "poulpe",
+      "poulpes",
+      "octopus",
+      "octopuses"
+    ],
+    "category": "Un animal",
+    "facts": [
+      "Un animal marin au corps mou, avec huit bras garnis de ventouses et aucun os.",
+      "Il a trois cœurs et du sang bleu.",
+      "Il peut changer de couleur et de texture de peau en un instant pour se cacher, et projette de l'encre noire pour s'échapper.",
+      "Il est très intelligent : il ouvre des bocaux, résout des énigmes et transporte des coquillages pour s'y cacher.",
+      "Il a un bec dur et pointu et se nourrit de crabes, de coquillages et de poissons.",
+      "Il peut se glisser par n'importe quel trou plus grand que son bec ; la plus grande espèce atteint plus de quatre mètres d'envergure.",
+      "On en mange à de nombreux endroits, de la Méditerranée au Japon et en Corée."
+    ]
+  },
+  "candle": {
+    "name": "bougie",
+    "article": "une",
+    "aliases": [
+      "bougies",
+      "candle",
+      "candles",
+      "chandelle",
+      "chandelles",
+      "cierge"
+    ],
+    "category": "Quelque chose à la maison",
+    "facts": [
+      "Un bâton ou un bloc de cire traversé en son milieu par une mèche en fil ; allumée, la flamme fait fondre et brûle la cire.",
+      "Elle donne de la lumière et un peu de chaleur, et a éclairé les maisons pendant des milliers d'années avant la lumière électrique.",
+      "Elle est faite de paraffine, de cire d'abeille, de soja ou d'autres cires, de toutes les couleurs, et beaucoup sont parfumées.",
+      "Il en existe de longues et fines, de grosses épaisses, de petites bougies chauffe-plat et des bougies en pot de verre.",
+      "On les souffle sur les gâteaux d'anniversaire et on les allume pour les fêtes, les dîners et les coupures de courant.",
+      "La flamme peut brûler, il ne faut donc jamais la laisser sans surveillance."
+    ]
+  },
+  "volcano": {
+    "name": "volcan",
+    "article": "un",
+    "aliases": [
+      "volcans",
+      "volcano",
+      "volcanoes",
+      "montagne volcanique"
+    ],
+    "category": "Un lieu",
+    "facts": [
+      "Une ouverture dans la croûte terrestre par laquelle de la roche en fusion (le magma), des cendres et des gaz jaillissent ou s'écoulent.",
+      "Souvent une montagne en forme de cône, formée de couches de lave refroidie et de cendres.",
+      "Il peut être actif, endormi ou éteint.",
+      "La lave peut dépasser 1 000 °C et rougeoyer d'un éclat orange et rouge ; ses gaz sentent l'œuf pourri.",
+      "Beaucoup se trouvent autour de la « ceinture de feu » du Pacifique ; certains sont sous la mer, et des îles comme Hawaï et l'Islande sont nées de leurs éruptions.",
+      "Une éruption peut être mortelle, mais le sol volcanique est très fertile.",
+      "L'obsidienne, un verre naturel noir et brillant, se forme lorsque la lave refroidit très vite."
+    ]
+  },
+  "popcorn": {
+    "name": "pop-corn",
+    "article": "un",
+    "aliases": [
+      "pop-corns",
+      "popcorn",
+      "popcorns",
+      "pop corn",
+      "maïs soufflé",
+      "maïs éclaté"
+    ],
+    "category": "Quelque chose que l'on mange",
+    "facts": [
+      "Un en-cas fait de grains d'une variété spéciale de maïs qui gonflent et éclatent à la chaleur.",
+      "Chaque grain contient une goutte d'eau ; la chaleur la transforme en vapeur jusqu'à ce que l'enveloppe dure éclate avec un « pop ».",
+      "Le grain se retourne en une petite boule blanche, légère et croquante.",
+      "On le mange salé, au beurre ou sucré avec du caramel ou du sucre, et il dégage une forte odeur pendant qu'il éclate.",
+      "C'est l'en-cas classique au cinéma.",
+      "Les peuples d'Amérique faisaient déjà éclater du maïs il y a des milliers d'années.",
+      "Les grains qui n'éclatent jamais sont parfois appelés des « vieilles filles »."
+    ]
+  },
+  "telescope": {
+    "name": "télescope",
+    "article": "un",
+    "aliases": [
+      "télescopes",
+      "telescope",
+      "telescopes",
+      "lunette astronomique",
+      "longue-vue"
+    ],
+    "category": "Une invention",
+    "facts": [
+      "Un instrument qui fait paraître plus grands et plus proches les objets éloignés, grâce à des lentilles ou à des miroirs courbes.",
+      "Les premiers ont été fabriqués aux Pays-Bas en 1608 ; Galilée en braqua un vers le ciel en 1609 et vit des lunes autour de Jupiter.",
+      "C'est généralement un long tube posé sur un support ou un trépied, dans lequel on regarde par un oculaire à une extrémité.",
+      "Les géants logent dans des observatoires à coupole au sommet des montagnes, et certains sont envoyés dans l'espace.",
+      "On s'en sert pour observer les étoiles la nuit, faire de l'astronomie ou regarder les oiseaux ou les navires ; un petit modèle portatif est une longue-vue.",
+      "Regarder le Soleil à travers un télescope peut rendre aveugle."
+    ]
+  },
+  "cactus": {
+    "name": "cactus",
+    "article": "un",
+    "aliases": [
+      "cactus",
+      "cacti",
+      "cactuses",
+      "cactées"
+    ],
+    "category": "Un être vivant",
+    "facts": [
+      "Une plante épineuse des régions sèches, surtout d'Amérique, qui stocke l'eau dans une tige verte, épaisse et cireuse.",
+      "Ses épines sont des feuilles transformées par l'évolution : elles le protègent des animaux et l'ombragent du soleil.",
+      "Certaines espèces sont petites et rondes comme une balle ; le saguaro devient une haute colonne à bras, de plus de 12 mètres de haut.",
+      "Beaucoup portent de vives fleurs, et certains donnent des fruits sucrés.",
+      "Certaines espèces se mangent, comme le fruit du figuier de Barbarie et les raquettes de nopal.",
+      "C'est une plante d'intérieur populaire car il lui faut très peu d'eau, et les jardineries en vendent.",
+      "Ses épines peuvent piquer et faire mal."
+    ]
+  },
+  "piano": {
+    "name": "piano",
+    "article": "un",
+    "aliases": [
+      "pianos",
+      "pianoforte",
+      "piano à queue",
+      "piano droit"
+    ],
+    "category": "Quelque chose dont on joue",
+    "facts": [
+      "Un grand instrument de musique avec un clavier de 88 touches noires et blanches.",
+      "En appuyant sur une touche, un marteau recouvert de feutre frappe des cordes d'acier tendues à l'intérieur.",
+      "Il a été inventé en Italie vers 1700 ; son nom complet, pianoforte, signifie « doux-fort ».",
+      "Il existe en version droite, haute, contre un mur, ou en piano à queue, long, sur trois pieds, avec un couvercle qui se soulève.",
+      "Son coffre est en bois, souvent noir brillant, autour d'un lourd cadre en fer, ce qui le rend très pesant ; beaucoup reposent sur de petites roulettes.",
+      "Des pédales en bas modifient le son des notes ; il existe aussi des versions numériques électriques."
+    ]
+  },
+  "honeybee": {
+    "name": "abeille",
+    "article": "une",
+    "aliases": [
+      "abeilles",
+      "honeybee",
+      "honeybees",
+      "honey bee",
+      "bee",
+      "bees",
+      "abeille à miel"
+    ],
+    "category": "Un animal",
+    "facts": [
+      "Un petit insecte volant qui vit en grande colonie avec une reine, des milliers d'ouvrières et quelques faux bourdons.",
+      "Elle récolte le nectar et le pollen des fleurs, pollinisant les cultures au passage.",
+      "Elle produit du miel et de la cire, et construit une ruche faite de cellules de cire à six côtés.",
+      "Elle est rayée de jaune doré et de noir, et son corps est couvert de minuscules poils.",
+      "Une ouvrière ne peut piquer qu'une fois, puis elle meurt ; elle exécute une « danse frétillante » pour indiquer aux autres où se trouvent les fleurs.",
+      "Elle bourdonne parce que ses ailes battent environ 200 fois par seconde ; les apiculteurs gardent leurs colonies dans des ruches en bois."
+    ]
+  },
+  "snowman": {
+    "name": "bonhomme de neige",
+    "article": "un",
+    "aliases": [
+      "bonhommes de neige",
+      "snowman",
+      "snowmen",
+      "snow man",
+      "bonhomme hiver"
+    ],
+    "category": "Quelque chose que l'on fabrique",
+    "facts": [
+      "Une silhouette faite de deux ou trois grosses boules de neige tassée empilées les unes sur les autres.",
+      "On lui met généralement une carotte pour le nez, du charbon ou des cailloux pour les yeux et les boutons, des branches pour les bras, et souvent un chapeau et une écharpe.",
+      "On en fabrique pour s'amuser les jours de neige, et il fond quand le temps se réchauffe.",
+      "La neige se tasse le mieux quand elle est légèrement humide, près du point de congélation.",
+      "On en construit au moins depuis le Moyen Âge.",
+      "Il est blanc, rond et généralement à peu près aussi haut qu'un enfant ou qu'un petit adulte."
+    ]
+  },
+  "toothbrush": {
+    "name": "brosse à dents",
+    "article": "une",
+    "aliases": [
+      "brosses à dents",
+      "brosse à dent",
+      "toothbrush",
+      "toothbrushes",
+      "tooth brush"
+    ],
+    "category": "Quelque chose à la maison",
+    "facts": [
+      "Une petite brosse sur un long manche pour nettoyer les dents, utilisée avec du dentifrice, généralement deux fois par jour.",
+      "Le manche est généralement en plastique, parfois en bambou, et il existe de toutes les couleurs ; les poils sont le plus souvent en nylon.",
+      "Les brosses à dents à poils ont été fabriquées en Chine à la fin des années 1400 ; avant cela, on mâchait des brindilles.",
+      "Les modèles électriques bourdonnent et font tourner ou vibrer les poils.",
+      "Les dentistes conseillent de la remplacer environ tous les trois mois.",
+      "On la garde dans la salle de bains, souvent debout dans un gobelet près du lavabo."
+    ]
+  },
+  "library": {
+    "name": "bibliothèque",
+    "article": "une",
+    "aliases": [
+      "bibliothèques",
+      "library",
+      "libraries",
+      "médiathèque",
+      "bibliothèque municipale"
+    ],
+    "category": "Un lieu",
+    "facts": [
+      "Un bâtiment ou une salle rempli de livres et d'autres documents que l'on peut lire sur place ou emprunter gratuitement.",
+      "Les livres sont rangés sur des étagères par sujet ou par auteur, et un bibliothécaire vous aide à trouver ce que vous cherchez.",
+      "Il faut généralement une carte de bibliothèque pour emprunter, et rapporter les ouvrages avant la date de retour.",
+      "Elle est réputée pour son silence, et les vieux livres lui donnent une odeur particulière.",
+      "L'antique bibliothèque d'Alexandrie était l'une des plus célèbres.",
+      "Beaucoup prêtent aussi des films et des jeux, mettent des ordinateurs à disposition et organisent des cercles de lecture et des événements."
+    ]
+  },
+  "mushroom": {
+    "name": "champignon",
+    "article": "un",
+    "aliases": [
+      "champignons",
+      "mushroom",
+      "mushrooms",
+      "toadstool",
+      "champignon vénéneux"
+    ],
+    "category": "Quelque chose dans la nature",
+    "facts": [
+      "Le corps reproducteur d'un champignon. Les champignons ne sont ni des plantes ni des animaux, mais un règne à part.",
+      "Il a généralement un pied et un chapeau en forme de parapluie, avec dessous des lamelles ou des pores qui libèrent les spores.",
+      "Il pousse dans les endroits humides et ombragés : le sol des forêts, les troncs pourris et les pelouses après la pluie.",
+      "Beaucoup d'espèces se mangent, comme le champignon de Paris, le shiitake et le portobello, et se cuisinent comme un légume ; certaines espèces sauvages sont mortellement toxiques.",
+      "L'essentiel du champignon est un réseau de filaments caché sous terre ; le champignon visible n'est que la partie qui sort de terre.",
+      "La plupart sont blancs, bruns ou beige clair ; quelques-uns sont rouge vif à taches blanches.",
+      "Il est mou et dégage une odeur de terre."
+    ]
+  },
+  "hot-air-balloon": {
+    "name": "montgolfière",
+    "article": "une",
+    "aliases": [
+      "montgolfières",
+      "hot air balloon",
+      "hot air balloons",
+      "ballon à air chaud",
+      "ballon"
+    ],
+    "category": "Une invention",
+    "facts": [
+      "Un immense sac de tissu, l'enveloppe, avec une nacelle suspendue en dessous, qui vole en chauffant l'air intérieur au moyen d'un brûleur à gaz.",
+      "L'air chaud est plus léger que l'air plus froid qui l'entoure, c'est pourquoi le ballon s'élève.",
+      "Le pilote ne peut que le faire monter ou descendre ; le vent décide de sa trajectoire.",
+      "Le premier vol avec des passagers a eu lieu à Paris en 1783.",
+      "La nacelle est généralement en osier tressé ; l'enveloppe est en nylon aux couleurs vives, souvent multicolore, et plus haute qu'une maison.",
+      "Le brûleur gronde et rougeoie ; on en fait au lever du soleil pour la vue, et lors de fêtes."
+    ]
+  },
+  "giraffe": {
+    "name": "girafe",
+    "article": "une",
+    "aliases": [
+      "girafes",
+      "giraffe",
+      "giraffes"
+    ],
+    "category": "Un animal",
+    "facts": [
+      "L'animal vivant le plus grand, jusqu'à environ 5,5 mètres, avec un très long cou et de longues pattes.",
+      "Elle vit dans les savanes herbeuses d'Afrique.",
+      "Son pelage porte des taches brun orangé séparées par des lignes claires, et chaque motif est unique.",
+      "Elle mange les feuilles des arbres les plus hauts, surtout des acacias, avec une longue langue sombre.",
+      "Son cou compte sept os, autant que le vôtre.",
+      "Elle est surtout silencieuse mais peut émettre des bourdonnements et des reniflements ; elle court vite et frappe assez fort du sabot pour repousser un lion.",
+      "Elle porte sur la tête deux petites protubérances cornues et velues appelées ossicônes."
+    ]
+  },
+  "pizza": {
+    "name": "pizza",
+    "article": "une",
+    "aliases": [
+      "pizzas",
+      "pizza pie",
+      "pizza napolitaine"
+    ],
+    "category": "Quelque chose que l'on mange",
+    "facts": [
+      "Une base de pain plate et ronde, recouverte de sauce tomate et de fromage, le plus souvent de la mozzarella, cuite dans un four très chaud.",
+      "La pizza que nous connaissons a pris forme à Naples, en Italie, aux XVIIIe et XIXe siècles.",
+      "Les garnitures varient à l'infini : basilic, pepperoni, champignons, olives, poivrons.",
+      "Elle est coupée en parts triangulaires et souvent livrée chaude dans une boîte carrée en carton.",
+      "Un four à bois peut en cuire une en 90 secondes environ.",
+      "Elle sent merveilleusement bon et fait partie des plats les plus populaires au monde."
+    ]
+  },
+  "compass": {
+    "name": "boussole",
+    "article": "une",
+    "aliases": [
+      "boussoles",
+      "compass",
+      "compasses",
+      "boussole magnétique"
+    ],
+    "category": "Une invention",
+    "facts": [
+      "Un petit instrument muni d'une aiguille aimantée qui s'oriente toute seule vers le nord.",
+      "Il fonctionne parce que la Terre est elle-même un aimant géant.",
+      "C'est généralement un boîtier rond avec un cadran marqué N, E, S et O, sous du verre ou du plastique transparent.",
+      "Il a été inventé en Chine, et les marins s'en servaient pour naviguer il y a environ 900 ans.",
+      "Les randonneurs et les marins en utilisent un avec une carte ; les téléphones en intègrent une version numérique.",
+      "Un aimant approché de près trompe l'aiguille."
+    ]
+  },
+  "rainbow": {
+    "name": "arc-en-ciel",
+    "article": "un",
+    "aliases": [
+      "arcs-en-ciel",
+      "rainbow",
+      "rainbows",
+      "rain bow"
+    ],
+    "category": "Quelque chose dans la nature",
+    "facts": [
+      "Un arc de couleurs dans le ciel : rouge, orange, jaune, vert, bleu, indigo et violet.",
+      "Il apparaît lorsque la lumière du soleil traverse les gouttes de pluie, qui la dévient et la décomposent en ses couleurs.",
+      "On le voit quand le Soleil est derrière soi et que la pluie est devant, souvent juste après une averse.",
+      "Il forme en réalité un cercle complet ; depuis le sol, l'horizon en cache la partie inférieure.",
+      "Parfois, un second arc plus pâle apparaît au-dessus, avec les couleurs inversées.",
+      "Il est fait de lumière, ce n'est pas quelque chose que l'on peut toucher, et il se déplace avec vous : on ne peut donc jamais l'atteindre."
+    ]
+  },
+  "scissors": {
+    "name": "paire de ciseaux",
+    "article": "une",
+    "aliases": [
+      "ciseaux",
+      "scissors",
+      "scissor",
+      "pair of scissors",
+      "paire de ciseaux"
+    ],
+    "category": "Un outil",
+    "facts": [
+      "Un outil de coupe composé de deux lames métalliques réunies par un axe ; on l'ouvre et on le ferme grâce aux anneaux pour les doigts et le pouce.",
+      "Elle coupe le papier, le tissu, les cheveux et la ficelle, avec un petit bruit sec.",
+      "Les anciens Égyptiens utilisaient des ciseaux à ressort il y a plus de 3 000 ans ; les Romains en avaient à pivot comme les nôtres.",
+      "Les poignées sont souvent en plastique coloré ; ceux des enfants ont des bouts arrondis.",
+      "Sur les paires pour gauchers, les lames sont inversées.",
+      "Les lames sont tranchantes, il ne faut donc jamais courir avec des ciseaux."
+    ]
+  },
+  "owl": {
+    "name": "chouette",
+    "article": "une",
+    "aliases": [
+      "chouettes",
+      "hibou",
+      "hiboux",
+      "owl",
+      "owls",
+      "chouette hulotte"
+    ],
+    "category": "Un animal",
+    "facts": [
+      "Un oiseau de proie qui chasse surtout la nuit.",
+      "Il a de grands yeux tournés vers l'avant dans un visage plat et rond, un bec crochu et des serres acérées.",
+      "Il peut tourner la tête sur environ les trois quarts d'un tour.",
+      "Ses plumes douces et frangées lui permettent de voler presque sans bruit.",
+      "Il mange des souris, des campagnols, des insectes et des poissons, avale ses proies tout rond et rejette des pelotes de poils et d'os.",
+      "Il hulule ou pousse des cris stridents ; il en existe environ 250 espèces, sur tous les continents sauf l'Antarctique.",
+      "Ses plumes sont brunes, grises ou, pour le harfang des neiges de l'Arctique, blanches."
+    ]
+  },
+  "refrigerator": {
+    "name": "réfrigérateur",
+    "article": "un",
+    "aliases": [
+      "réfrigérateurs",
+      "refrigerator",
+      "refrigerators",
+      "fridge",
+      "frigo",
+      "frigidaire"
+    ],
+    "category": "Une invention",
+    "facts": [
+      "Un gros appareil de cuisine qui garde les aliments au froid, autour de 4 °C, pour qu'ils se conservent plus longtemps.",
+      "Il fait circuler un fluide frigorigène qui absorbe la chaleur à l'intérieur et la rejette à l'arrière.",
+      "Il comporte généralement un compartiment congélateur, en dessous de -18 °C.",
+      "Une lumière s'allume à l'ouverture de la porte, et il bourdonne doucement pendant qu'il fonctionne.",
+      "Les réfrigérateurs électriques ménagers se sont répandus dans les années 1920 et 1930 ; avant cela, les glacières contenaient des blocs de glace.",
+      "Il est généralement blanc ou en acier inoxydable, à peu près de la taille d'une personne, et on colle des aimants et des notes sur sa porte."
+    ]
+  },
+  "carrot": {
+    "name": "carotte",
+    "article": "une",
+    "aliases": [
+      "carottes",
+      "carrot",
+      "carrots"
+    ],
+    "category": "Quelque chose que l'on mange",
+    "facts": [
+      "Un légume racine : long, pointu et généralement orange, surmonté de feuilles vertes finement découpées.",
+      "Il pousse sous terre et on l'arrache pour la récolte.",
+      "Il est croquant cru et légèrement sucré, encore plus sucré cuit.",
+      "Il est riche en bêta-carotène, que le corps transforme en vitamine A.",
+      "Les premières carottes étaient violettes ou jaunes ; les oranges se sont répandues au XVIIe siècle.",
+      "Les lapins et les chevaux les adorent, et l'une d'elles sert souvent de nez au bonhomme de neige."
+    ]
+  },
+  "desert": {
+    "name": "désert",
+    "article": "un",
+    "aliases": [
+      "déserts",
+      "desert",
+      "deserts"
+    ],
+    "category": "Un lieu",
+    "facts": [
+      "Un endroit qui reçoit très peu de pluie ou de neige : moins d'environ 250 mm par an.",
+      "On imagine des dunes de sable, mais la plupart des déserts sont faits de roche et de gravier.",
+      "Beaucoup sont brûlants le jour et froids la nuit, et certains sont froids toute l'année : l'Antarctique est le plus grand désert du monde, le Sahara le plus grand désert chaud.",
+      "Des plantes comme les cactus et des animaux comme les chameaux y vivent avec très peu d'eau.",
+      "Une oasis est un endroit du désert où l'eau affleure à la surface.",
+      "La chaleur et le manque d'eau peuvent être dangereux pour les voyageurs."
+    ]
+  },
+  "kite": {
+    "name": "cerf-volant",
+    "article": "un",
+    "aliases": [
+      "cerfs-volants",
+      "kite",
+      "kites",
+      "cerf volant"
+    ],
+    "category": "Quelque chose avec quoi on joue",
+    "facts": [
+      "Une armature légère recouverte de papier, de tissu ou de plastique, que l'on fait voler au vent au bout d'une longue ficelle.",
+      "Il est souvent en forme de losange, avec une longue queue qui le stabilise.",
+      "Il a été inventé en Chine il y a plus de 2 000 ans ; les armatures étaient en bambou ou en bois.",
+      "On en fait voler pour s'amuser les jours de vent sur les plages, dans les parcs et au sommet des collines, et de nombreux pays organisent des festivals de cerfs-volants.",
+      "Il existe de toutes les couleurs ; les grands se pilotent avec deux fils pour faire des figures, et ils claquent et bourdonnent au vent.",
+      "Il ne faut jamais le faire voler près des lignes électriques."
+    ]
+  },
+  "snail": {
+    "name": "escargot",
+    "article": "un",
+    "aliases": [
+      "escargots",
+      "snail",
+      "snails",
+      "limaçon",
+      "escargot de jardin"
+    ],
+    "category": "Un animal",
+    "facts": [
+      "Un petit animal au corps mou, un mollusque, avec une coquille en spirale enroulée sur le dos.",
+      "Il glisse lentement sur un pied musculeux, en laissant une traînée visqueuse.",
+      "Il possède deux paires de tentacules, avec les yeux au bout de la plus longue.",
+      "Les escargots de jardin mangent des plantes et sortent la nuit et après la pluie ; quand il fait sec, ils s'enferment dans leur coquille.",
+      "Ils vivent sur terre, dans les étangs et dans la mer ; quelques escargots marins, comme les cônes, chassent les poissons au venin.",
+      "Certaines personnes en élèvent comme animaux de compagnie, et en France on les mange sous le nom d'escargots."
+    ]
+  },
+  "cheese": {
+    "name": "fromage",
+    "article": "un",
+    "aliases": [
+      "fromages",
+      "cheese",
+      "cheeses"
+    ],
+    "category": "Quelque chose que l'on mange",
+    "facts": [
+      "Un aliment fabriqué à partir de lait (de vache, de chèvre, de brebis ou de bufflonne) que l'on fait cailler, que l'on égoutte et que l'on affine souvent.",
+      "Il en existe des milliers de sortes : le cheddar à pâte dure, le brie à pâte molle, les bleus veinés de moisissure, les fromages suisses à trous.",
+      "Il est souvent fabriqué en grosses meules rondes, puis coupé en quartiers ou en blocs.",
+      "Il est généralement jaune pâle ou blanc, et certaines variétés ont une odeur très forte.",
+      "On en fabrique depuis plus de 7 000 ans.",
+      "La plupart des réfrigérateurs en contiennent, et on en met dans les sandwichs, les pâtes et sur la pizza."
+    ]
+  },
+  "mirror": {
+    "name": "miroir",
+    "article": "un",
+    "aliases": [
+      "miroirs",
+      "mirror",
+      "mirrors",
+      "glace",
+      "miroir en pied"
+    ],
+    "category": "Quelque chose à la maison",
+    "facts": [
+      "Une plaque de verre recouverte à l'arrière d'une fine couche métallique brillante qui réfléchit la lumière, pour que l'on puisse s'y voir.",
+      "Il montre tout inversé, la gauche à la place de la droite.",
+      "Il est accroché dans les salles de bains, les chambres et les couloirs, et les voitures en ont ; il en existe de la taille d'une poche jusqu'au miroir en pied.",
+      "Autrefois, on utilisait de la pierre polie ou du bronze ; les miroirs en verre sont venus bien plus tard.",
+      "Casser un miroir porterait sept ans de malheur, et les morceaux brisés sont coupants.",
+      "Les miroirs courbes servent dans les télescopes, les périscopes et les appareils photo."
+    ]
+  },
+  "iceberg": {
+    "name": "iceberg",
+    "article": "un",
+    "aliases": [
+      "icebergs",
+      "iceberg",
+      "ice berg",
+      "bloc de glace"
+    ],
+    "category": "Quelque chose dans la nature",
+    "facts": [
+      "Un énorme bloc de glace d'eau douce qui s'est détaché d'un glacier ou d'une barrière de glace et flotte en mer.",
+      "Environ neuf dixièmes sont cachés sous l'eau : c'est « la pointe de l'iceberg ».",
+      "Il dérive au gré des courants marins dans les mers froides de l'Arctique et de l'Antarctique.",
+      "Il est blanc ou bleu ; la glace la plus ancienne et la plus dense paraît bleu profond, et ses bords peuvent être déchiquetés.",
+      "Certains sont grands comme une ville ; il craque, gémit et pétille en fondant et libère l'air ancien qui y était piégé.",
+      "C'est un danger pour les navires : l'un d'eux a coulé le Titanic en 1912."
+    ]
+  },
+  "camera": {
+    "name": "appareil photo",
+    "article": "un",
+    "aliases": [
+      "appareils photo",
+      "camera",
+      "cameras",
+      "appareil photographique",
+      "appareil numérique"
+    ],
+    "category": "Une invention",
+    "facts": [
+      "Un appareil qui prend des photos en laissant la lumière traverser une lentille de verre jusqu'à une pellicule ou un capteur numérique.",
+      "La plus ancienne photographie conservée a été prise en France dans les années 1820.",
+      "Son obturateur s'ouvre avec un clic pendant une fraction de seconde, et beaucoup ont un flash.",
+      "Il est généralement noir, du modèle de poche au gros appareil professionnel à objectifs interchangeables.",
+      "La plupart des téléphones en intègrent plusieurs, et la plupart fonctionnent avec des piles ou des batteries.",
+      "On s'en sert pour garder des souvenirs de vacances, d'actualité, d'art et de moments en famille."
+    ]
+  },
+  "frog": {
+    "name": "grenouille",
+    "article": "une",
+    "aliases": [
+      "grenouilles",
+      "frog",
+      "frogs",
+      "rainette",
+      "rainettes"
+    ],
+    "category": "Un animal",
+    "facts": [
+      "Un petit amphibien à la peau lisse et humide, avec de longues pattes arrière pour sauter et des pieds palmés pour nager.",
+      "Elle éclot d'un œuf dans l'eau sous forme de têtard à queue, puis développe des pattes.",
+      "Elle attrape des insectes et d'autres petits animaux avec une longue langue gluante.",
+      "Elle coasse, surtout la nuit et pendant la saison des amours.",
+      "Elle est généralement verte ou brune ; certaines grenouilles tropicales aux couleurs vives sont toxiques au toucher.",
+      "Elle respire en partie par la peau, vit sur tous les continents sauf l'Antarctique, et certaines personnes en élèvent comme animaux de compagnie.",
+      "Les cuisses de grenouille se mangent dans certains pays, comme en France."
+    ]
+  },
+  "pillow": {
+    "name": "oreiller",
+    "article": "un",
+    "aliases": [
+      "oreillers",
+      "pillow",
+      "pillows",
+      "coussin",
+      "coussins"
+    ],
+    "category": "Quelque chose à la maison",
+    "facts": [
+      "Un sac de tissu moelleux garni de plumes, de duvet, de mousse ou de fibres, pour poser sa tête au lit.",
+      "Il est généralement rectangulaire et glisse dans une taie d'oreiller amovible de n'importe quelle couleur.",
+      "On en trouve sur les lits chaque nuit, et des coussins plus petits sur les canapés.",
+      "Les anciens Égyptiens et Mésopotamiens utilisaient des oreillers durs taillés dans la pierre ou le bois.",
+      "On s'en sert pour se livrer à des batailles d'oreillers."
+    ]
+  },
+  "moon": {
+    "name": "lune",
+    "article": "une",
+    "aliases": [
+      "moon",
+      "pleine lune",
+      "lune terrestre",
+      "satellite de la Terre",
+      "full moon"
+    ],
+    "category": "Quelque chose dans la nature",
+    "facts": [
+      "Le seul satellite naturel de la Terre, à environ 384 000 km, qui tourne autour de la Terre environ une fois par mois.",
+      "Elle est rocheuse et gris blanc, couverte de cratères et de plaines sombres et poussiéreuses.",
+      "Elle ne produit pas sa propre lumière : elle brille de la lumière réfléchie du Soleil, et passe par des phases de la nouvelle lune à la pleine lune.",
+      "Son attraction provoque les marées.",
+      "Douze astronautes ont marché sur la Lune entre 1969 et 1972.",
+      "La même face est toujours tournée vers la Terre ; au soleil, sa surface est brûlante, à l'ombre elle est bien en dessous de zéro.",
+      "Sa largeur fait environ le quart de celle de la Terre."
+    ]
+  }
+}
