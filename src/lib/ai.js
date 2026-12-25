@@ -269,6 +269,14 @@ export function parseSecretReply(text) {
   }
 }
 
+/**
+ * Make one model-supplied text value safe for display: strip control
+ * characters, collapse whitespace and cap the length so a runaway reply cannot
+ * bloat the card or inject line breaks.
+ * @param {*} value - raw value from the parsed JSON reply
+ * @param {number} max - maximum number of characters to keep
+ * @returns {string}
+ */
 const cleanLine = (value, max) =>
   String(value == null ? '' : value)
     .replace(/[\u0000-\u001f\u007f]/g, ' ')

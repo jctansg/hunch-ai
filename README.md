@@ -60,8 +60,16 @@ Requires Node 22.23.4 or newer.
   other -ai tools. Streaks and statistics use local daily history.
 - **SEO** — `src/layouts/Base.astro` renders per-language title, description,
   canonical, hreflang alternates (plus `x-default`), Open Graph, Twitter card
-  and JSON-LD `WebApplication` (`src/data/seo.js`). `/sitemap.xml` and
-  `/robots.txt` are generated at build time.
+  (with image alt), JSON-LD `WebApplication` (`src/data/seo.js`) and PWA
+  meta tags. 404 pages are `noindex, follow` with no canonical or JSON-LD.
+  `/sitemap.xml` (all 12 languages with hreflang alternates) and
+  `/robots.txt` are generated at build time (`src/lib/sitemap.js`).
+- **PWA / offline** — `public/manifest.webmanifest` provides standalone
+  install icons (192/512 PNG, maskable and SVG), the Apple touch icon and
+  app meta tags. `public/sw.js` is registered only in production
+  (`src/layouts/Base.astro`), caches the core shell and icons, serves
+  network-first with an offline fallback, and skips dev modules and
+  cross-origin/AI requests. Dev clears any old registration and cache.
 
 ## Source map
 
@@ -82,8 +90,8 @@ Requires Node 22.23.4 or newer.
 | `src/pageComponents/Hunch.astro` | page markup (translated at build) |
 | `src/layouts/Base.astro` | HTML shell and meta |
 | `src/styles/global.css` | full stylesheet (light/dark, RTL) |
-| `public/` | favicon, manifest, service worker, OG image |
-| `tests/` | unit tests for game, AI and localization logic |
+| `public/` | favicon/icons, PWA manifest + service worker, OG image |
+| `tests/` | unit tests for game, AI, localization and SEO/sitemap logic |
 
 ## Deploy
 

@@ -193,6 +193,12 @@ export function allowedSlips(length) {
   return 2;
 }
 
+/**
+ * Remove spaces from normalised text so "hot air balloon" and "hotairballoon"
+ * compare as the same answer.
+ * @param {string} text
+ * @returns {string}
+ */
 const squash = (text) => text.replace(/ /g, '');
 
 /**

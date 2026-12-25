@@ -8,8 +8,18 @@
  * the network fails. AI requests and the contact form go to other origins and
  * are never cached or intercepted.
  */
-const CACHE = 'hunch-ai-v2';
-const CORE = ['./', './manifest.webmanifest', './favicon.svg', './icon.svg'];
+const CACHE = 'hunch-ai-v3';
+const CORE = [
+  './',
+  './manifest.webmanifest',
+  './favicon.svg',
+  './icon.svg',
+  './icon-192.png',
+  './icon-512.png',
+  './icon-maskable-512.png',
+  './apple-touch-icon.png',
+  './og-image.png',
+];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -35,6 +45,7 @@ self.addEventListener('activate', (event) => {
  * app shell at './').
  * @param {Request} request
  * @param {string} [fallback]
+ * @returns {Promise<Response>}
  */
 async function networkFirst(request, fallback) {
   try {

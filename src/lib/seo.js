@@ -30,9 +30,11 @@ function localizedUrl(lang) {
 /**
  * Build all head metadata for a page in the given language.
  * @param {string} lang - internal language code
+ * @param {object} [options]
+ * @param {boolean} [options.noindex] - true for error pages (404): ask crawlers not to index, drop canonical/hreflang/JSON-LD
  * @returns {object} title, description, canonical, alternates, OG/Twitter, JSON-LD
  */
-export function buildSeo(lang) {
+export function buildSeo(lang, { noindex = false } = {}) {
   const locale = localeOf(lang);
   const meta = SEO[lang] || SEO.en;
   const canonical = localizedUrl(lang);
@@ -59,8 +61,25 @@ export function buildSeo(lang) {
   };
   if (JSONLD.alternateName) jsonLd.alternateName = JSONLD.alternateName;
   jsonLd.description = meta.jsonDesc || meta.description;
+  jsonLd.image = image.url;
+  jsonLd.author = { '@type': 'Organization', name: SITE.author, url: SITE.github };
+  jsonLd.sameAs = [SITE.github];
   for (const key of Object.keys(JSONLD)) {
-    if (['@context', '@type', 'url', 'inLanguage', 'name', 'alternateName', 'description'].includes(key)) continue;
+    if (
+      [
+        '@context',
+        '@type',
+        'url',
+        'inLanguage',
+        'name',
+        'alternateName',
+        'description',
+        'image',
+        'author',
+        'sameAs',
+      ].includes(key)
+    )
+      continue;
     jsonLd[key] = JSONLD[key];
   }
 
@@ -72,9 +91,9 @@ export function buildSeo(lang) {
     description: meta.description,
     keywords: meta.keywords,
     author: SITE.author,
-    robots: 'index, follow',
-    canonical,
-    alternates,
+    robots: noindex ? 'noindex, follow' : 'index, follow',
+    canonical: noindex ? null : canonical,
+    alternates: noindex ? [] : alternates,
     siteName: SITE.name,
     ogTitle: meta.ogTitle,
     ogLocale: locale.ogLocale,
@@ -83,6 +102,6 @@ export function buildSeo(lang) {
     twitterTitle: meta.twitterTitle,
     twitterDescription: meta.twitterDescription,
     image,
-    jsonLd,
+    jsonLd: noindex ? null : jsonLd,
   };
 }

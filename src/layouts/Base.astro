@@ -1,17 +1,19 @@
 ---
 /*
- * Shared HTML shell: meta headers, canonical + hreflang alternates, Open
- * Graph, Twitter cards, JSON-LD and the service-worker registration.
+ * Shared HTML shell: SEO meta headers, canonical + hreflang alternates, Open
+ * Graph, Twitter cards, JSON-LD, PWA manifest/icons and the service-worker
+ * registration. Pass `noindex` on error pages such as 404 so they are not
+ * indexed and carry no canonical/hreflang/JSON-LD.
  */
 import '../styles/global.css';
 import { buildSeo } from '../lib/seo.js';
 
-const { lang = 'en' } = Astro.props;
-const seo = buildSeo(lang);
+const { lang = 'en', noindex = false } = Astro.props;
+const seo = buildSeo(lang, { noindex });
 const base = import.meta.env.BASE_URL.replace(/\/+$/, '') + '/';
 const dev = import.meta.env.DEV;
 /* Escape "<" so a string inside the JSON-LD can never close the script tag. */
-const jsonLd = JSON.stringify(seo.jsonLd).replace(/</g, '\\u003c');
+const jsonLd = seo.jsonLd ? JSON.stringify(seo.jsonLd).replace(/</g, '\\u003c') : null;
 const FAVICON_DATA = "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20x='4'%20y='4'%20width='56'%20height='52'%20rx='20'%20fill='%236a3df0'/%3E%3Ctext%20x='32'%20y='44'%20text-anchor='middle'%20font-family='Arial,sans-serif'%20font-weight='900'%20font-size='38'%20fill='%23ffb423'%3E%3F%3C/text%3E%3C/svg%3E";
 ---
 
@@ -29,13 +31,23 @@ const FAVICON_DATA = "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/
     <meta name="theme-color" content="#130e25" media="(prefers-color-scheme: dark)" />
     <meta name="color-scheme" content="light dark" />
 
-    <link rel="canonical" href={seo.canonical} />
+    <!-- PWA: installable standalone app on Android/Chrome and iOS Safari. -->
+    <meta name="application-name" content={seo.siteName} />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content={seo.siteName} />
+    <link rel="apple-touch-icon" sizes="180x180" href={base + 'apple-touch-icon.png'} />
+
+    <!-- Canonical + hreflang alternates (omitted on noindex pages). -->
+    {seo.canonical && <link rel="canonical" href={seo.canonical} />}
     {seo.alternates.map((alternate) => (
       <link rel="alternate" hreflang={alternate.hreflang} href={alternate.href} />
     ))}
 
+    <!-- Open Graph / Twitter social cards. -->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content={seo.canonical} />
+    {seo.canonical && <meta property="og:url" content={seo.canonical} />}
     <meta property="og:title" content={seo.ogTitle} />
     <meta property="og:description" content={seo.ogDescription} />
     <meta property="og:site_name" content={seo.siteName} />
@@ -52,8 +64,10 @@ const FAVICON_DATA = "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/
     <meta name="twitter:title" content={seo.twitterTitle} />
     <meta name="twitter:description" content={seo.twitterDescription} />
     <meta name="twitter:image" content={seo.image.url} />
+    <meta name="twitter:image:alt" content={seo.image.alt} />
 
-    <script type="application/ld+json" set:html={jsonLd} />
+    <!-- Schema.org WebApplication JSON-LD (omitted on noindex pages). -->
+    {jsonLd && <script type="application/ld+json" set:html={jsonLd} />}
 
     <link rel="icon" href={FAVICON_DATA} />
     <link rel="icon" type="image/svg+xml" href={base + 'favicon.svg'} />
